@@ -1,0 +1,1504 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook source_file="الخريطة البرامجية لقناة اقرأ الفضائية - خريطة عيد الأضحى 1446هـ - للفترة من 30الى 31) مايو 2026  EX 2.xlsx">
+  <metadata>
+    <converted_at>2026-05-13T13:16:55</converted_at>
+    <sheet_count>2</sheet_count>
+  </metadata>
+  <sheet index="1" name="خريطة عيد الاضحى 2026 م  (1)">
+    <row number="2">
+      <cell ref="A2" column="A" type="s">مكه</cell>
+      <cell ref="B2" column="B" type="s">GMT</cell>
+      <cell ref="C2" column="C" type="s">المده </cell>
+      <cell ref="D2" column="D" type="s">الجمعة</cell>
+      <cell ref="E2" column="E" type="s">السبت</cell>
+      <cell ref="F2" column="F" type="s">الاحد</cell>
+    </row>
+    <row number="3">
+      <cell ref="A3" column="A">0.16666666666666666</cell>
+      <cell ref="B3" column="B">4.1666666666666664E-2</cell>
+      <cell ref="C3" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D3" column="D" />
+      <cell ref="E3" column="E" />
+      <cell ref="F3" column="F" />
+    </row>
+    <row number="4">
+      <cell ref="A4" column="A" formula="SUM(A3+C3)">0.1736111111111111</cell>
+      <cell ref="B4" column="B" formula="SUM(B3+C3)">4.8611111111111105E-2</cell>
+      <cell ref="C4" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D4" column="D" />
+      <cell ref="E4" column="E" />
+      <cell ref="F4" column="F" />
+    </row>
+    <row number="5">
+      <cell ref="A5" column="A" formula="SUM(A4+C4)">0.18055555555555555</cell>
+      <cell ref="B5" column="B" formula="SUM(B4+C4)">5.5555555555555552E-2</cell>
+      <cell ref="C5" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D5" column="D" />
+      <cell ref="E5" column="E" />
+      <cell ref="F5" column="F" />
+    </row>
+    <row number="6">
+      <cell ref="A6" column="A">0.1875</cell>
+      <cell ref="B6" column="B">6.25E-2</cell>
+      <cell ref="C6" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D6" column="D" />
+      <cell ref="E6" column="E" />
+      <cell ref="F6" column="F" />
+    </row>
+    <row number="7">
+      <cell ref="A7" column="A">0.20833333333333334</cell>
+      <cell ref="B7" column="B">8.3333333333333329E-2</cell>
+      <cell ref="C7" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D7" column="D" />
+      <cell ref="E7" column="E" />
+      <cell ref="F7" column="F" />
+    </row>
+    <row number="8">
+      <cell ref="A8" column="A">0.21527777777777779</cell>
+      <cell ref="B8" column="B">9.0277777777777776E-2</cell>
+      <cell ref="C8" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D8" column="D" />
+      <cell ref="E8" column="E" />
+      <cell ref="F8" column="F" />
+    </row>
+    <row number="9">
+      <cell ref="A9" column="A">0.22222222222222224</cell>
+      <cell ref="B9" column="B">9.7222222222222224E-2</cell>
+      <cell ref="C9" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D9" column="D" />
+      <cell ref="E9" column="E" />
+      <cell ref="F9" column="F" />
+    </row>
+    <row number="10">
+      <cell ref="A10" column="A">0.22916666666666669</cell>
+      <cell ref="B10" column="B">0.10416666666666667</cell>
+      <cell ref="C10" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D10" column="D" />
+      <cell ref="E10" column="E" />
+      <cell ref="F10" column="F" />
+    </row>
+    <row number="11">
+      <cell ref="A11" column="A">0.25</cell>
+      <cell ref="B11" column="B">0.125</cell>
+      <cell ref="C11" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D11" column="D" />
+      <cell ref="E11" column="E" />
+      <cell ref="F11" column="F" />
+    </row>
+    <row number="12">
+      <cell ref="A12" column="A">0.25694444444444442</cell>
+      <cell ref="B12" column="B">0.13194444444444445</cell>
+      <cell ref="C12" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D12" column="D" />
+      <cell ref="E12" column="E" />
+      <cell ref="F12" column="F" />
+    </row>
+    <row number="13">
+      <cell ref="A13" column="A">0.26388888888888884</cell>
+      <cell ref="B13" column="B">0.1388888888888889</cell>
+      <cell ref="C13" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D13" column="D" />
+      <cell ref="E13" column="E" />
+      <cell ref="F13" column="F" />
+    </row>
+    <row number="14">
+      <cell ref="A14" column="A">0.27083333333333326</cell>
+      <cell ref="B14" column="B">0.14583333333333334</cell>
+      <cell ref="C14" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D14" column="D" />
+      <cell ref="E14" column="E" />
+      <cell ref="F14" column="F" />
+    </row>
+    <row number="15">
+      <cell ref="A15" column="A">0.27777777777777768</cell>
+      <cell ref="B15" column="B">0.15277777777777779</cell>
+      <cell ref="C15" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D15" column="D" />
+      <cell ref="E15" column="E" />
+      <cell ref="F15" column="F" />
+    </row>
+    <row number="16">
+      <cell ref="A16" column="A">0.2847222222222221</cell>
+      <cell ref="B16" column="B">0.15972222222222224</cell>
+      <cell ref="C16" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D16" column="D" />
+      <cell ref="E16" column="E" />
+      <cell ref="F16" column="F" />
+    </row>
+    <row number="17">
+      <cell ref="A17" column="A">0.29166666666666652</cell>
+      <cell ref="B17" column="B">0.16666666666666669</cell>
+      <cell ref="C17" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D17" column="D" />
+      <cell ref="E17" column="E" />
+      <cell ref="F17" column="F" />
+    </row>
+    <row number="18">
+      <cell ref="A18" column="A">0.29861111111111094</cell>
+      <cell ref="B18" column="B">0.17361111111111113</cell>
+      <cell ref="C18" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D18" column="D" />
+      <cell ref="E18" column="E" />
+      <cell ref="F18" column="F" />
+    </row>
+    <row number="19">
+      <cell ref="A19" column="A">0.30555555555555536</cell>
+      <cell ref="B19" column="B">0.18055555555555558</cell>
+      <cell ref="C19" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D19" column="D" />
+      <cell ref="E19" column="E" />
+      <cell ref="F19" column="F" />
+    </row>
+    <row number="20">
+      <cell ref="A20" column="A">0.31249999999999978</cell>
+      <cell ref="B20" column="B">0.18750000000000003</cell>
+      <cell ref="C20" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D20" column="D" />
+      <cell ref="E20" column="E" />
+      <cell ref="F20" column="F" />
+    </row>
+    <row number="21">
+      <cell ref="A21" column="A">0.3194444444444442</cell>
+      <cell ref="B21" column="B">0.19444444444444448</cell>
+      <cell ref="C21" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D21" column="D" />
+      <cell ref="E21" column="E" />
+      <cell ref="F21" column="F" />
+    </row>
+    <row number="22">
+      <cell ref="A22" column="A">0.32638888888888862</cell>
+      <cell ref="B22" column="B">0.20138888888888892</cell>
+      <cell ref="C22" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D22" column="D" />
+      <cell ref="E22" column="E" />
+      <cell ref="F22" column="F" />
+    </row>
+    <row number="23">
+      <cell ref="A23" column="A">0.33333333333333304</cell>
+      <cell ref="B23" column="B">0.20833333333333337</cell>
+      <cell ref="C23" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D23" column="D" />
+      <cell ref="E23" column="E" />
+      <cell ref="F23" column="F" />
+    </row>
+    <row number="24">
+      <cell ref="A24" column="A">0.34027777777777746</cell>
+      <cell ref="B24" column="B">0.21527777777777782</cell>
+      <cell ref="C24" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D24" column="D" />
+      <cell ref="E24" column="E" />
+      <cell ref="F24" column="F" />
+    </row>
+    <row number="25">
+      <cell ref="A25" column="A">0.34722222222222188</cell>
+      <cell ref="B25" column="B">0.22222222222222227</cell>
+      <cell ref="C25" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D25" column="D" />
+      <cell ref="E25" column="E" />
+      <cell ref="F25" column="F" />
+    </row>
+    <row number="26">
+      <cell ref="A26" column="A">0.3541666666666663</cell>
+      <cell ref="B26" column="B">0.22916666666666671</cell>
+      <cell ref="C26" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D26" column="D" />
+      <cell ref="E26" column="E" />
+      <cell ref="F26" column="F" />
+    </row>
+    <row number="27">
+      <cell ref="A27" column="A">0.36111111111111072</cell>
+      <cell ref="B27" column="B">0.23611111111111116</cell>
+      <cell ref="C27" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D27" column="D" />
+      <cell ref="E27" column="E" />
+      <cell ref="F27" column="F" />
+    </row>
+    <row number="28">
+      <cell ref="A28" column="A">0.36805555555555514</cell>
+      <cell ref="B28" column="B">0.24305555555555561</cell>
+      <cell ref="C28" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D28" column="D" />
+      <cell ref="E28" column="E" />
+      <cell ref="F28" column="F" />
+    </row>
+    <row number="29">
+      <cell ref="A29" column="A">0.37499999999999956</cell>
+      <cell ref="B29" column="B">0.25000000000000006</cell>
+      <cell ref="C29" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D29" column="D" />
+      <cell ref="E29" column="E" />
+      <cell ref="F29" column="F" />
+    </row>
+    <row number="30">
+      <cell ref="A30" column="A">0.38194444444444398</cell>
+      <cell ref="B30" column="B">0.25694444444444448</cell>
+      <cell ref="C30" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D30" column="D" />
+      <cell ref="E30" column="E" />
+      <cell ref="F30" column="F" />
+    </row>
+    <row number="31">
+      <cell ref="A31" column="A">0.3888888888888884</cell>
+      <cell ref="B31" column="B">0.2638888888888889</cell>
+      <cell ref="C31" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D31" column="D" />
+      <cell ref="E31" column="E" />
+      <cell ref="F31" column="F" />
+    </row>
+    <row number="32">
+      <cell ref="A32" column="A" formula="SUM(A31+C31)">0.39583333333333282</cell>
+      <cell ref="B32" column="B" formula="SUM(B31+C31)">0.27083333333333331</cell>
+      <cell ref="C32" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D32" column="D" />
+      <cell ref="E32" column="E" />
+      <cell ref="F32" column="F" />
+    </row>
+    <row number="33">
+      <cell ref="A33" column="A">0.40277777777777724</cell>
+      <cell ref="B33" column="B">0.27777777777777773</cell>
+      <cell ref="C33" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D33" column="D" />
+      <cell ref="E33" column="E" />
+      <cell ref="F33" column="F" />
+    </row>
+    <row number="34">
+      <cell ref="A34" column="A" formula="SUM(A33+C33)">0.40972222222222165</cell>
+      <cell ref="B34" column="B" formula="SUM(B33+C33)">0.28472222222222215</cell>
+      <cell ref="C34" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D34" column="D" />
+      <cell ref="E34" column="E" />
+      <cell ref="F34" column="F" />
+    </row>
+    <row number="35">
+      <cell ref="A35" column="A">0.41666666666666607</cell>
+      <cell ref="B35" column="B">0.29166666666666657</cell>
+      <cell ref="C35" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D35" column="D" />
+      <cell ref="E35" column="E" />
+      <cell ref="F35" column="F" />
+    </row>
+    <row number="36">
+      <cell ref="A36" column="A">0.42361111111111049</cell>
+      <cell ref="B36" column="B">0.29861111111111099</cell>
+      <cell ref="C36" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D36" column="D" />
+      <cell ref="E36" column="E" />
+      <cell ref="F36" column="F" />
+    </row>
+    <row number="37">
+      <cell ref="A37" column="A">0.43055555555555491</cell>
+      <cell ref="B37" column="B">0.30555555555555541</cell>
+      <cell ref="C37" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D37" column="D" />
+      <cell ref="E37" column="E" />
+      <cell ref="F37" column="F" />
+    </row>
+    <row number="38">
+      <cell ref="A38" column="A">0.43749999999999933</cell>
+      <cell ref="B38" column="B">0.31249999999999983</cell>
+      <cell ref="C38" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D38" column="D" />
+      <cell ref="E38" column="E" />
+      <cell ref="F38" column="F" />
+    </row>
+    <row number="39">
+      <cell ref="A39" column="A">0.44444444444444375</cell>
+      <cell ref="B39" column="B">0.31944444444444425</cell>
+      <cell ref="C39" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D39" column="D" />
+      <cell ref="E39" column="E" />
+      <cell ref="F39" column="F" />
+    </row>
+    <row number="40">
+      <cell ref="A40" column="A">0.48611111111111044</cell>
+      <cell ref="B40" column="B">0.36111111111111094</cell>
+      <cell ref="C40" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D40" column="D" />
+      <cell ref="E40" column="E" />
+      <cell ref="F40" column="F" />
+    </row>
+    <row number="41">
+      <cell ref="A41" column="A">0.49305555555555486</cell>
+      <cell ref="B41" column="B">0.36805555555555536</cell>
+      <cell ref="C41" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D41" column="D" />
+      <cell ref="E41" column="E" />
+      <cell ref="F41" column="F" />
+    </row>
+    <row number="42">
+      <cell ref="A42" column="A">0.49999999999999928</cell>
+      <cell ref="B42" column="B">0.37499999999999978</cell>
+      <cell ref="C42" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D42" column="D" />
+      <cell ref="E42" column="E" type="s">سورة الكهف+ فترة أذان  صلاة الجمعة من مكة المكرمة</cell>
+      <cell ref="F42" column="F" />
+    </row>
+    <row number="43">
+      <cell ref="A43" column="A">0.52083333333333259</cell>
+      <cell ref="B43" column="B">0.39583333333333309</cell>
+      <cell ref="C43" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D43" column="D" />
+      <cell ref="E43" column="E" />
+      <cell ref="F43" column="F" />
+    </row>
+    <row number="44">
+      <cell ref="A44" column="A">0.54166666666666596</cell>
+      <cell ref="B44" column="B">0.41666666666666641</cell>
+      <cell ref="C44" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D44" column="D" />
+      <cell ref="E44" column="E" />
+      <cell ref="F44" column="F" />
+    </row>
+    <row number="45">
+      <cell ref="A45" column="A">0.54861111111111038</cell>
+      <cell ref="B45" column="B">0.42361111111111083</cell>
+      <cell ref="C45" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D45" column="D" />
+      <cell ref="E45" column="E" />
+      <cell ref="F45" column="F" />
+    </row>
+    <row number="46">
+      <cell ref="A46" column="A">0.5555555555555548</cell>
+      <cell ref="B46" column="B">0.43055555555555525</cell>
+      <cell ref="C46" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D46" column="D" />
+      <cell ref="E46" column="E" />
+      <cell ref="F46" column="F" />
+    </row>
+    <row number="47">
+      <cell ref="A47" column="A">0.56249999999999922</cell>
+      <cell ref="B47" column="B">0.43749999999999967</cell>
+      <cell ref="C47" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D47" column="D" />
+      <cell ref="E47" column="E" />
+      <cell ref="F47" column="F" />
+    </row>
+    <row number="48">
+      <cell ref="A48" column="A">0.56944444444444364</cell>
+      <cell ref="B48" column="B">0.44444444444444409</cell>
+      <cell ref="C48" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D48" column="D" />
+      <cell ref="E48" column="E" />
+      <cell ref="F48" column="F" />
+    </row>
+    <row number="49">
+      <cell ref="A49" column="A">0.57638888888888806</cell>
+      <cell ref="B49" column="B">0.45138888888888851</cell>
+      <cell ref="C49" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D49" column="D" />
+      <cell ref="E49" column="E" />
+      <cell ref="F49" column="F" />
+    </row>
+    <row number="50">
+      <cell ref="A50" column="A" formula="SUM(A49+C49)">0.58333333333333248</cell>
+      <cell ref="B50" column="B" formula="SUM(B49+C49)">0.45833333333333293</cell>
+      <cell ref="C50" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D50" column="D" />
+      <cell ref="E50" column="E" />
+      <cell ref="F50" column="F" />
+    </row>
+    <row number="51">
+      <cell ref="A51" column="A">0.5902777777777769</cell>
+      <cell ref="B51" column="B">0.46527777777777735</cell>
+      <cell ref="C51" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D51" column="D" />
+      <cell ref="E51" column="E" />
+      <cell ref="F51" column="F" />
+    </row>
+    <row number="52">
+      <cell ref="A52" column="A">0.59722222222222132</cell>
+      <cell ref="B52" column="B">0.47222222222222177</cell>
+      <cell ref="C52" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D52" column="D" />
+      <cell ref="E52" column="E" />
+      <cell ref="F52" column="F" />
+    </row>
+    <row number="53">
+      <cell ref="A53" column="A">0.60416666666666574</cell>
+      <cell ref="B53" column="B">0.47916666666666619</cell>
+      <cell ref="C53" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D53" column="D" />
+      <cell ref="E53" column="E" />
+      <cell ref="F53" column="F" />
+    </row>
+    <row number="54">
+      <cell ref="A54" column="A">0.61111111111111016</cell>
+      <cell ref="B54" column="B">0.48611111111111061</cell>
+      <cell ref="C54" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D54" column="D" />
+      <cell ref="E54" column="E" />
+      <cell ref="F54" column="F" />
+    </row>
+    <row number="55">
+      <cell ref="A55" column="A">0.61805555555555458</cell>
+      <cell ref="B55" column="B">0.49305555555555503</cell>
+      <cell ref="C55" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D55" column="D" />
+      <cell ref="E55" column="E" />
+      <cell ref="F55" column="F" />
+    </row>
+    <row number="56">
+      <cell ref="A56" column="A">0.624999999999999</cell>
+      <cell ref="B56" column="B">0.49999999999999944</cell>
+      <cell ref="C56" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D56" column="D" />
+      <cell ref="E56" column="E" />
+      <cell ref="F56" column="F" />
+    </row>
+    <row number="57">
+      <cell ref="A57" column="A">0.63194444444444342</cell>
+      <cell ref="B57" column="B">0.50694444444444386</cell>
+      <cell ref="C57" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D57" column="D" />
+      <cell ref="E57" column="E" />
+      <cell ref="F57" column="F" />
+    </row>
+    <row number="58">
+      <cell ref="A58" column="A">0.63888888888888784</cell>
+      <cell ref="B58" column="B">0.51388888888888828</cell>
+      <cell ref="C58" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D58" column="D" />
+      <cell ref="E58" column="E" />
+      <cell ref="F58" column="F" />
+    </row>
+    <row number="59">
+      <cell ref="A59" column="A">0.64583333333333226</cell>
+      <cell ref="B59" column="B">0.5208333333333327</cell>
+      <cell ref="C59" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D59" column="D" />
+      <cell ref="E59" column="E" />
+      <cell ref="F59" column="F" />
+    </row>
+    <row number="60">
+      <cell ref="A60" column="A">0.65277777777777668</cell>
+      <cell ref="B60" column="B">0.52777777777777712</cell>
+      <cell ref="C60" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D60" column="D" />
+      <cell ref="E60" column="E" />
+      <cell ref="F60" column="F" />
+    </row>
+    <row number="61">
+      <cell ref="A61" column="A">0.6597222222222211</cell>
+      <cell ref="B61" column="B">0.53472222222222154</cell>
+      <cell ref="C61" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D61" column="D" />
+      <cell ref="E61" column="E" />
+      <cell ref="F61" column="F" />
+    </row>
+    <row number="62">
+      <cell ref="A62" column="A">0.66666666666666552</cell>
+      <cell ref="B62" column="B">0.54166666666666596</cell>
+      <cell ref="C62" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D62" column="D" />
+      <cell ref="E62" column="E" />
+      <cell ref="F62" column="F" />
+    </row>
+    <row number="63">
+      <cell ref="A63" column="A">0.67361111111110994</cell>
+      <cell ref="B63" column="B">0.54861111111111038</cell>
+      <cell ref="C63" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D63" column="D" />
+      <cell ref="E63" column="E" />
+      <cell ref="F63" column="F" />
+    </row>
+    <row number="64">
+      <cell ref="A64" column="A">0.68055555555555436</cell>
+      <cell ref="B64" column="B">0.5555555555555548</cell>
+      <cell ref="C64" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D64" column="D" />
+      <cell ref="E64" column="E" />
+      <cell ref="F64" column="F" />
+    </row>
+    <row number="65">
+      <cell ref="A65" column="A">0.68749999999999878</cell>
+      <cell ref="B65" column="B">0.56249999999999922</cell>
+      <cell ref="C65" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D65" column="D" />
+      <cell ref="E65" column="E" />
+      <cell ref="F65" column="F" />
+    </row>
+    <row number="66">
+      <cell ref="A66" column="A">0.66666666666666663</cell>
+      <cell ref="B66" column="B">0.54166666666666663</cell>
+      <cell ref="C66" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D66" column="D" />
+      <cell ref="E66" column="E" type="s"> فضاءات سعودية 747 </cell>
+      <cell ref="F66" column="F" type="s"> فضاءات سعودية 747 </cell>
+    </row>
+    <row number="67">
+      <cell ref="A67" column="A" formula="SUM(A66+C66)">0.68402777777777779</cell>
+      <cell ref="B67" column="B" formula="SUM(B66+C66)">0.55902777777777779</cell>
+      <cell ref="C67" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D67" column="D" />
+      <cell ref="E67" column="E" type="s"> أربح مع اقرأ - حلقات الحج  806   </cell>
+      <cell ref="F67" column="F" type="s"> أربح مع اقرأ - حلقات الحج  806   </cell>
+    </row>
+    <row number="68">
+      <cell ref="A68" column="A" formula="SUM(A67+C67)">0.69097222222222221</cell>
+      <cell ref="B68" column="B" formula="SUM(B67+C67)">0.56597222222222221</cell>
+      <cell ref="C68" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D68" column="D" />
+      <cell ref="E68" column="E" type="s">مساجد حول العالم 65</cell>
+      <cell ref="F68" column="F" type="s">مساجد حول العالم 65</cell>
+    </row>
+    <row number="69">
+      <cell ref="A69" column="A">0.70138888888888884</cell>
+      <cell ref="B69" column="B">0.57638888888888884</cell>
+      <cell ref="C69" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D69" column="D" />
+      <cell ref="E69" column="E" type="s"> أناشيد المرعشلي 781 </cell>
+      <cell ref="F69" column="F" type="s"> أناشيد المرعشلي 781 </cell>
+    </row>
+    <row number="70">
+      <cell ref="A70" column="A">0.71527777777777768</cell>
+      <cell ref="B70" column="B">0.59027777777777768</cell>
+      <cell ref="C70" column="C">3.472222222222222E-3</cell>
+      <cell ref="D70" column="D" />
+      <cell ref="E70" column="E" type="s">حروف والوان  745 </cell>
+      <cell ref="F70" column="F" type="s">حروف والوان  745 </cell>
+    </row>
+    <row number="71">
+      <cell ref="A71" column="A">0.71874999999999989</cell>
+      <cell ref="B71" column="B">0.59374999999999989</cell>
+      <cell ref="C71" column="C">3.472222222222222E-3</cell>
+      <cell ref="D71" column="D" />
+      <cell ref="E71" column="E" type="s">وهذا البلد الامين 738  </cell>
+      <cell ref="F71" column="F" type="s">وهذا البلد الامين 738  </cell>
+    </row>
+    <row number="72">
+      <cell ref="A72" column="A">0.7222222222222221</cell>
+      <cell ref="B72" column="B">0.5972222222222221</cell>
+      <cell ref="C72" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D72" column="D" />
+      <cell ref="E72" column="E" type="s">رحلة في مدينة  92</cell>
+      <cell ref="F72" column="F" type="s">رحلة في مدينة  92</cell>
+    </row>
+    <row number="73">
+      <cell ref="A73" column="A">0.73958333333333326</cell>
+      <cell ref="B73" column="B">0.61458333333333326</cell>
+      <cell ref="C73" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D73" column="D" />
+      <cell ref="E73" column="E" type="s">الفن المعماري  في الحجاز 860</cell>
+      <cell ref="F73" column="F" type="s">الفن المعماري  في الحجاز 860</cell>
+    </row>
+    <row number="74">
+      <cell ref="A74" column="A">0.75694444444444442</cell>
+      <cell ref="B74" column="B">0.63194444444444442</cell>
+      <cell ref="C74" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D74" column="D" />
+      <cell ref="E74" column="E" type="s">فيلم كسوة الكعبة 979</cell>
+      <cell ref="F74" column="F" type="s">مساجد في التاريخ حلقة مختاره مسجد الخيف 22 + وثائقي الجمرات 750</cell>
+    </row>
+    <row number="75">
+      <cell ref="A75" column="A" formula="SUM(A74+C74)">0.77083333333333326</cell>
+      <cell ref="B75" column="B" formula="SUM(B74+C74)">0.64583333333333326</cell>
+      <cell ref="C75" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D75" column="D" />
+      <cell ref="E75" column="E" type="s">قضايا الحج - الهام شاهين 590</cell>
+      <cell ref="F75" column="F" type="s">قضايا الحج - الهام شاهين 590</cell>
+    </row>
+    <row number="76">
+      <cell ref="A76" column="A" formula="SUM(A75+C75)">0.79166666666666663</cell>
+      <cell ref="B76" column="B" formula="SUM(B75+C75)">0.66666666666666663</cell>
+      <cell ref="C76" column="C">2.4305555555555556E-2</cell>
+      <cell ref="D76" column="D" type="s"> أذان وصلاة المغرب من مكة المكرمة (  18:59 18:59 )</cell>
+      <cell ref="E76" column="E" type="s"> أذان وصلاة المغرب من مكة المكرمة (  18:59 18:59 )</cell>
+      <cell ref="F76" column="F" type="s"> أذان وصلاة المغرب من مكة المكرمة (  18:59 18:59 )</cell>
+    </row>
+    <row number="77">
+      <cell ref="A77" column="A">0.81597222222222221</cell>
+      <cell ref="B77" column="B">0.69097222222222221</cell>
+      <cell ref="C77" column="C">3.4722222222222224E-2</cell>
+      <cell ref="D77" column="D" />
+      <cell ref="E77" column="E" type="s">وثائقي فيلم البيت العتيق  2</cell>
+      <cell ref="F77" column="F" type="s">وثائقي فيلم المدينة خير لهم لو كانوا يعلمون  71</cell>
+    </row>
+    <row number="78">
+      <cell ref="A78" column="A" formula="SUM(A77+C77)">0.85069444444444442</cell>
+      <cell ref="B78" column="B" formula="SUM(B77+C77)">0.72569444444444442</cell>
+      <cell ref="C78" column="C">2.4305555555555556E-2</cell>
+      <cell ref="D78" column="D" type="s"> أذان وصلاة العشاء من مكة المكرمة ( 20:29  ـــ 20:29 ) </cell>
+      <cell ref="E78" column="E" type="s"> أذان وصلاة العشاء من مكة المكرمة ( 20:29  ـــ 20:29 ) </cell>
+      <cell ref="F78" column="F" type="s"> أذان وصلاة العشاء من مكة المكرمة ( 20:29  ـــ 20:29 ) </cell>
+    </row>
+    <row number="79">
+      <cell ref="A79" column="A">0.875</cell>
+      <cell ref="B79" column="B">0.75</cell>
+      <cell ref="C79" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D79" column="D" type="s">مكة ملتقى الامم 148</cell>
+      <cell ref="E79" column="E" type="s">كنت واصبحت 778  </cell>
+      <cell ref="F79" column="F" type="s">كنت واصبحت 778  </cell>
+    </row>
+    <row number="80">
+      <cell ref="A80" column="A">0.89583333333333337</cell>
+      <cell ref="B80" column="B">0.77083333333333337</cell>
+      <cell ref="C80" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D80" column="D" type="s">ملحمة الحج 246</cell>
+      <cell ref="E80" column="E" type="s">ملحمة الحج 246</cell>
+      <cell ref="F80" column="F" type="s">ملحمة الحج 246</cell>
+    </row>
+    <row number="81">
+      <cell ref="A81" column="A">0.91666666666666674</cell>
+      <cell ref="B81" column="B">0.79166666666666674</cell>
+      <cell ref="C81" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D81" column="D" type="s">الحج في ذاكرتهم  - وائل رفيق  801</cell>
+      <cell ref="E81" column="E" type="s">الحج في ذاكرتهم  - وائل رفيق  801</cell>
+      <cell ref="F81" column="F" type="s">الحج في ذاكرتهم  - وائل رفيق  801</cell>
+    </row>
+    <row number="82">
+      <cell ref="A82" column="A">0.93750000000000011</cell>
+      <cell ref="B82" column="B">0.81250000000000011</cell>
+      <cell ref="C82" column="C">3.125E-2</cell>
+      <cell ref="D82" column="D" type="s"> ليالي الفرح 892</cell>
+      <cell ref="E82" column="E" type="s"> ليالي الفرح 892</cell>
+      <cell ref="F82" column="F" type="s"> ليالي الفرح 892</cell>
+    </row>
+    <row number="83">
+      <cell ref="A83" column="A">0.96875000000000011</cell>
+      <cell ref="B83" column="B">0.84375000000000011</cell>
+      <cell ref="C83" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D83" column="D" type="s">سهر عربية من المغرب 884</cell>
+      <cell ref="E83" column="E" type="s">سهر عربية من المغرب 884</cell>
+      <cell ref="F83" column="F" type="s">سهر عربية من المغرب 884</cell>
+    </row>
+    <row number="84">
+      <cell ref="A84" column="A">1.0104166666666667</cell>
+      <cell ref="B84" column="B">0.88541666666666674</cell>
+      <cell ref="C84" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D84" column="D" type="s"> وثائقي فيلم الحج 598 </cell>
+      <cell ref="E84" column="E" type="s"> فضاءات سعودية 747  R1</cell>
+      <cell ref="F84" column="F" type="s"> فضاءات سعودية 747  R1</cell>
+    </row>
+    <row number="85">
+      <cell ref="A85" column="A">1.0277777777777779</cell>
+      <cell ref="B85" column="B">0.9027777777777779</cell>
+      <cell ref="C85" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D85" column="D" />
+      <cell ref="E85" column="E" type="s"> أربح مع اقرأ - حلقات الحج  806   R1</cell>
+      <cell ref="F85" column="F" type="s"> أربح مع اقرأ - حلقات الحج  806   R1</cell>
+    </row>
+    <row number="86">
+      <cell ref="A86" column="A">1.0347222222222223</cell>
+      <cell ref="B86" column="B">0.90972222222222232</cell>
+      <cell ref="C86" column="C">3.472222222222222E-3</cell>
+      <cell ref="D86" column="D" />
+      <cell ref="E86" column="E" type="s">وهذا البلد الامين 738   R1</cell>
+      <cell ref="F86" column="F" type="s">وهذا البلد الامين 738   R1</cell>
+    </row>
+    <row number="87">
+      <cell ref="A87" column="A">1.0381944444444446</cell>
+      <cell ref="B87" column="B">0.91319444444444453</cell>
+      <cell ref="C87" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D87" column="D" />
+      <cell ref="E87" column="E" type="s">فيلم كسوة الكعبة 979   R1</cell>
+      <cell ref="F87" column="F" type="s">مساجد في التاريخ حلقة مختاره مسجد الخيف 22 + وثائقي الجمرات 750   R1</cell>
+    </row>
+    <row number="88">
+      <cell ref="A88" column="A">1.0520833333333335</cell>
+      <cell ref="B88" column="B">0.92708333333333337</cell>
+      <cell ref="C88" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D88" column="D" type="s">قضايا الحج - الهام شاهين 590   R1</cell>
+      <cell ref="E88" column="E" type="s">قضايا الحج - الهام شاهين 590   R1</cell>
+      <cell ref="F88" column="F" type="s">قضايا الحج - الهام شاهين 590   R1</cell>
+    </row>
+    <row number="89">
+      <cell ref="A89" column="A">1.0729166666666667</cell>
+      <cell ref="B89" column="B">0.94791666666666674</cell>
+      <cell ref="C89" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D89" column="D" type="s">مكة ملتقى الامم 148 R1 + حكايا العيد كليب 667 </cell>
+      <cell ref="E89" column="E" type="s">مساجد حول العالم 65 R1</cell>
+      <cell ref="F89" column="F" type="s">مساجد حول العالم 65 R1</cell>
+    </row>
+    <row number="90">
+      <cell ref="A90" column="A">1.0833333333333335</cell>
+      <cell ref="B90" column="B">0.95833333333333337</cell>
+      <cell ref="C90" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D90" column="D" />
+      <cell ref="E90" column="E" type="s"> أناشيد المرعشلي 781   R1</cell>
+      <cell ref="F90" column="F" type="s"> أناشيد المرعشلي 781   R1</cell>
+    </row>
+    <row number="91">
+      <cell ref="A91" column="A">1.0972222222222223</cell>
+      <cell ref="B91" column="B">0.97222222222222221</cell>
+      <cell ref="C91" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D91" column="D" type="s">ملحمة الحج 246  R1</cell>
+      <cell ref="E91" column="E" type="s">ملحمة الحج 246  R1</cell>
+      <cell ref="F91" column="F" type="s">ملحمة الحج 246  R1</cell>
+    </row>
+    <row number="92">
+      <cell ref="A92" column="A">1.1180555555555556</cell>
+      <cell ref="B92" column="B">0.99305555555555558</cell>
+      <cell ref="C92" column="C">3.472222222222222E-3</cell>
+      <cell ref="D92" column="D" type="s"> وثائقي فيلم الحج 598  R1</cell>
+      <cell ref="E92" column="E" type="s">حروف والوان  745   R1</cell>
+      <cell ref="F92" column="F" type="s">حروف والوان  745   R1</cell>
+    </row>
+    <row number="93">
+      <cell ref="A93" column="A">1.1215277777777779</cell>
+      <cell ref="B93" column="B">0.99652777777777779</cell>
+      <cell ref="C93" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D93" column="D" />
+      <cell ref="E93" column="E" type="s">رحلة في مدينة  92  R1</cell>
+      <cell ref="F93" column="F" type="s">رحلة في مدينة  92  R1</cell>
+    </row>
+    <row number="94">
+      <cell ref="A94" column="A">1.1388888888888891</cell>
+      <cell ref="B94" column="B">1.0138888888888888</cell>
+      <cell ref="C94" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D94" column="D" />
+      <cell ref="E94" column="E" type="s">الفن المعماري  في الحجاز 860   R1</cell>
+      <cell ref="F94" column="F" type="s">الفن المعماري  في الحجاز 860   R1</cell>
+    </row>
+    <row number="95">
+      <cell ref="A95" column="A">1.1562500000000002</cell>
+      <cell ref="B95" column="B">1.03125</cell>
+      <cell ref="C95" column="C">3.472222222222222E-3</cell>
+      <cell ref="D95" column="D" />
+      <cell ref="E95" column="E" type="s">مساجد حول العالم 65 R2</cell>
+      <cell ref="F95" column="F" type="s">مساجد حول العالم 65 R2</cell>
+    </row>
+    <row number="96">
+      <cell ref="A96" column="A">1.1597222222222225</cell>
+      <cell ref="B96" column="B">1.0347222222222223</cell>
+      <cell ref="C96" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D96" column="D" type="s">كليب حكايا العيد +667 + اناشيد منوعه</cell>
+      <cell ref="E96" column="E" />
+      <cell ref="F96" column="F" />
+    </row>
+    <row number="97">
+      <cell ref="A97" column="A" type="s">ملاحظات مهمة :       •	    جميع البرامج موضوعة في خانة توقيتات أطول من وقتها الفعلي لبث فواصل وتنويهات القناة  من المكتبة  ..                   |       # تكثيف فواصل العرضات بين البرامج    طوال اليومين 30 و 31 مايو 2026  
+                                       •    تتحرك البرامج مع حركة الصلاة       •      البرامج ( التي تنتهي  قبل نهاية الشهر  يتم اعادة حلقات مختارة ) .                          |      # فيديو كليب هلا عيد يتم يبث بعد    مغرب يوم 12 ذو الحجة 1447هـ        ويستمر حتى 31 مايو 2026 الاطفاء والايقاف                                                                                                                                                                                                                                                                                            الساعة 12 منتصف الليل                                 
+                                       •  البرامج الجديده = NEW                       •       الإعادة = R                                                                                                                                        </cell>
+      <cell ref="B97" column="B" />
+      <cell ref="C97" column="C" />
+      <cell ref="D97" column="D" />
+      <cell ref="E97" column="E" />
+      <cell ref="F97" column="F" />
+    </row>
+    <row number="98">
+      <cell ref="A98" column="A" />
+      <cell ref="B98" column="B" />
+      <cell ref="C98" column="C" />
+      <cell ref="D98" column="D" />
+      <cell ref="E98" column="E" />
+      <cell ref="F98" column="F" />
+    </row>
+    <row number="99">
+      <cell ref="F99" column="F" type="s">   </cell>
+    </row>
+    <row number="100" />
+    <row number="101" />
+    <row number="102" />
+    <row number="103" />
+    <row number="104" />
+    <row number="105" />
+    <row number="106" />
+    <row number="107" />
+  </sheet>
+  <sheet index="2" name="خريطة عيد الأضحى 2026 م (2)">
+    <row number="1">
+      <cell ref="A1" column="A" type="s">مكه</cell>
+      <cell ref="B1" column="B" type="s">GMT</cell>
+      <cell ref="C1" column="C" type="s">المده </cell>
+      <cell ref="D1" column="D" type="s">السبت</cell>
+      <cell ref="E1" column="E" type="s">الاحد </cell>
+      <cell ref="F1" column="F" type="s">الاثنين</cell>
+    </row>
+    <row number="2">
+      <cell ref="A2" column="A">0.16666666666666666</cell>
+      <cell ref="B2" column="B">4.1666666666666664E-2</cell>
+      <cell ref="C2" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D2" column="D" />
+      <cell ref="E2" column="E" />
+      <cell ref="F2" column="F" />
+    </row>
+    <row number="3">
+      <cell ref="A3" column="A" formula="SUM(A2+C2)">0.1736111111111111</cell>
+      <cell ref="B3" column="B" formula="SUM(B2+C2)">4.8611111111111105E-2</cell>
+      <cell ref="C3" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D3" column="D" />
+      <cell ref="E3" column="E" />
+      <cell ref="F3" column="F" />
+    </row>
+    <row number="4">
+      <cell ref="A4" column="A" formula="SUM(A3+C3)">0.18055555555555555</cell>
+      <cell ref="B4" column="B" formula="SUM(B3+C3)">5.5555555555555552E-2</cell>
+      <cell ref="C4" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D4" column="D" />
+      <cell ref="E4" column="E" />
+      <cell ref="F4" column="F" />
+    </row>
+    <row number="5">
+      <cell ref="A5" column="A">0.1875</cell>
+      <cell ref="B5" column="B">6.25E-2</cell>
+      <cell ref="C5" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D5" column="D" />
+      <cell ref="E5" column="E" />
+      <cell ref="F5" column="F" />
+    </row>
+    <row number="6">
+      <cell ref="A6" column="A">0.20833333333333334</cell>
+      <cell ref="B6" column="B">8.3333333333333329E-2</cell>
+      <cell ref="C6" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D6" column="D" />
+      <cell ref="E6" column="E" />
+      <cell ref="F6" column="F" />
+    </row>
+    <row number="7">
+      <cell ref="A7" column="A">0.21527777777777779</cell>
+      <cell ref="B7" column="B">9.0277777777777776E-2</cell>
+      <cell ref="C7" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D7" column="D" />
+      <cell ref="E7" column="E" />
+      <cell ref="F7" column="F" />
+    </row>
+    <row number="8">
+      <cell ref="A8" column="A">0.22222222222222224</cell>
+      <cell ref="B8" column="B">9.7222222222222224E-2</cell>
+      <cell ref="C8" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D8" column="D" />
+      <cell ref="E8" column="E" />
+      <cell ref="F8" column="F" />
+    </row>
+    <row number="9">
+      <cell ref="A9" column="A">0.22916666666666669</cell>
+      <cell ref="B9" column="B">0.10416666666666667</cell>
+      <cell ref="C9" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D9" column="D" />
+      <cell ref="E9" column="E" />
+      <cell ref="F9" column="F" />
+    </row>
+    <row number="10">
+      <cell ref="A10" column="A">0.25</cell>
+      <cell ref="B10" column="B">0.125</cell>
+      <cell ref="C10" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D10" column="D" />
+      <cell ref="E10" column="E" />
+      <cell ref="F10" column="F" />
+    </row>
+    <row number="11">
+      <cell ref="A11" column="A">0.25694444444444442</cell>
+      <cell ref="B11" column="B">0.13194444444444445</cell>
+      <cell ref="C11" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D11" column="D" />
+      <cell ref="E11" column="E" />
+      <cell ref="F11" column="F" />
+    </row>
+    <row number="12">
+      <cell ref="A12" column="A">0.26388888888888884</cell>
+      <cell ref="B12" column="B">0.1388888888888889</cell>
+      <cell ref="C12" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D12" column="D" />
+      <cell ref="E12" column="E" />
+      <cell ref="F12" column="F" />
+    </row>
+    <row number="13">
+      <cell ref="A13" column="A">0.27083333333333326</cell>
+      <cell ref="B13" column="B">0.14583333333333334</cell>
+      <cell ref="C13" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D13" column="D" />
+      <cell ref="E13" column="E" />
+      <cell ref="F13" column="F" />
+    </row>
+    <row number="14">
+      <cell ref="A14" column="A">0.27777777777777768</cell>
+      <cell ref="B14" column="B">0.15277777777777779</cell>
+      <cell ref="C14" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D14" column="D" />
+      <cell ref="E14" column="E" />
+      <cell ref="F14" column="F" />
+    </row>
+    <row number="15">
+      <cell ref="A15" column="A">0.2847222222222221</cell>
+      <cell ref="B15" column="B">0.15972222222222224</cell>
+      <cell ref="C15" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D15" column="D" />
+      <cell ref="E15" column="E" />
+      <cell ref="F15" column="F" />
+    </row>
+    <row number="16">
+      <cell ref="A16" column="A">0.29166666666666652</cell>
+      <cell ref="B16" column="B">0.16666666666666669</cell>
+      <cell ref="C16" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D16" column="D" />
+      <cell ref="E16" column="E" />
+      <cell ref="F16" column="F" />
+    </row>
+    <row number="17">
+      <cell ref="A17" column="A">0.29861111111111094</cell>
+      <cell ref="B17" column="B">0.17361111111111113</cell>
+      <cell ref="C17" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D17" column="D" />
+      <cell ref="E17" column="E" />
+      <cell ref="F17" column="F" />
+    </row>
+    <row number="18">
+      <cell ref="A18" column="A">0.30555555555555536</cell>
+      <cell ref="B18" column="B">0.18055555555555558</cell>
+      <cell ref="C18" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D18" column="D" />
+      <cell ref="E18" column="E" />
+      <cell ref="F18" column="F" />
+    </row>
+    <row number="19">
+      <cell ref="A19" column="A">0.31249999999999978</cell>
+      <cell ref="B19" column="B">0.18750000000000003</cell>
+      <cell ref="C19" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D19" column="D" />
+      <cell ref="E19" column="E" />
+      <cell ref="F19" column="F" />
+    </row>
+    <row number="20">
+      <cell ref="A20" column="A">0.3194444444444442</cell>
+      <cell ref="B20" column="B">0.19444444444444448</cell>
+      <cell ref="C20" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D20" column="D" />
+      <cell ref="E20" column="E" />
+      <cell ref="F20" column="F" />
+    </row>
+    <row number="21">
+      <cell ref="A21" column="A">0.32638888888888862</cell>
+      <cell ref="B21" column="B">0.20138888888888892</cell>
+      <cell ref="C21" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D21" column="D" />
+      <cell ref="E21" column="E" />
+      <cell ref="F21" column="F" />
+    </row>
+    <row number="22">
+      <cell ref="A22" column="A">0.33333333333333304</cell>
+      <cell ref="B22" column="B">0.20833333333333337</cell>
+      <cell ref="C22" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D22" column="D" />
+      <cell ref="E22" column="E" />
+      <cell ref="F22" column="F" />
+    </row>
+    <row number="23">
+      <cell ref="A23" column="A">0.34027777777777746</cell>
+      <cell ref="B23" column="B">0.21527777777777782</cell>
+      <cell ref="C23" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D23" column="D" />
+      <cell ref="E23" column="E" />
+      <cell ref="F23" column="F" />
+    </row>
+    <row number="24">
+      <cell ref="A24" column="A" formula="SUM(A23+C23)">0.34722222222222188</cell>
+      <cell ref="B24" column="B" formula="SUM(B23+C23)">0.22222222222222227</cell>
+      <cell ref="C24" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D24" column="D" />
+      <cell ref="E24" column="E" />
+      <cell ref="F24" column="F" />
+    </row>
+    <row number="25">
+      <cell ref="A25" column="A">0.3541666666666663</cell>
+      <cell ref="B25" column="B">0.22916666666666671</cell>
+      <cell ref="C25" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D25" column="D" />
+      <cell ref="E25" column="E" />
+      <cell ref="F25" column="F" />
+    </row>
+    <row number="26">
+      <cell ref="A26" column="A">0.36111111111111072</cell>
+      <cell ref="B26" column="B">0.23611111111111116</cell>
+      <cell ref="C26" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D26" column="D" />
+      <cell ref="E26" column="E" />
+      <cell ref="F26" column="F" />
+    </row>
+    <row number="27">
+      <cell ref="A27" column="A">0.36805555555555514</cell>
+      <cell ref="B27" column="B">0.24305555555555561</cell>
+      <cell ref="C27" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D27" column="D" />
+      <cell ref="E27" column="E" />
+      <cell ref="F27" column="F" />
+    </row>
+    <row number="28">
+      <cell ref="A28" column="A">0.37499999999999956</cell>
+      <cell ref="B28" column="B">0.25000000000000006</cell>
+      <cell ref="C28" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D28" column="D" />
+      <cell ref="E28" column="E" />
+      <cell ref="F28" column="F" />
+    </row>
+    <row number="29">
+      <cell ref="A29" column="A">0.38194444444444398</cell>
+      <cell ref="B29" column="B">0.25694444444444448</cell>
+      <cell ref="C29" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D29" column="D" />
+      <cell ref="E29" column="E" />
+      <cell ref="F29" column="F" />
+    </row>
+    <row number="30">
+      <cell ref="A30" column="A">0.3888888888888884</cell>
+      <cell ref="B30" column="B">0.2638888888888889</cell>
+      <cell ref="C30" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D30" column="D" />
+      <cell ref="E30" column="E" />
+      <cell ref="F30" column="F" />
+    </row>
+    <row number="31">
+      <cell ref="A31" column="A">0.39583333333333282</cell>
+      <cell ref="B31" column="B">0.27083333333333331</cell>
+      <cell ref="C31" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D31" column="D" />
+      <cell ref="E31" column="E" />
+      <cell ref="F31" column="F" />
+    </row>
+    <row number="32">
+      <cell ref="A32" column="A">0.40277777777777724</cell>
+      <cell ref="B32" column="B">0.27777777777777773</cell>
+      <cell ref="C32" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D32" column="D" />
+      <cell ref="E32" column="E" />
+      <cell ref="F32" column="F" />
+    </row>
+    <row number="33">
+      <cell ref="A33" column="A">0.40972222222222165</cell>
+      <cell ref="B33" column="B">0.28472222222222215</cell>
+      <cell ref="C33" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D33" column="D" />
+      <cell ref="E33" column="E" />
+      <cell ref="F33" column="F" />
+    </row>
+    <row number="34">
+      <cell ref="A34" column="A">0.41666666666666607</cell>
+      <cell ref="B34" column="B">0.29166666666666657</cell>
+      <cell ref="C34" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D34" column="D" />
+      <cell ref="E34" column="E" />
+      <cell ref="F34" column="F" />
+    </row>
+    <row number="35">
+      <cell ref="A35" column="A">0.42361111111111049</cell>
+      <cell ref="B35" column="B">0.29861111111111099</cell>
+      <cell ref="C35" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D35" column="D" />
+      <cell ref="E35" column="E" />
+      <cell ref="F35" column="F" />
+    </row>
+    <row number="36">
+      <cell ref="A36" column="A">0.43055555555555491</cell>
+      <cell ref="B36" column="B">0.30555555555555541</cell>
+      <cell ref="C36" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D36" column="D" />
+      <cell ref="E36" column="E" />
+      <cell ref="F36" column="F" />
+    </row>
+    <row number="37">
+      <cell ref="A37" column="A">0.43749999999999933</cell>
+      <cell ref="B37" column="B">0.31249999999999983</cell>
+      <cell ref="C37" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D37" column="D" />
+      <cell ref="E37" column="E" />
+      <cell ref="F37" column="F" />
+    </row>
+    <row number="38">
+      <cell ref="A38" column="A">0.44444444444444375</cell>
+      <cell ref="B38" column="B">0.31944444444444425</cell>
+      <cell ref="C38" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D38" column="D" />
+      <cell ref="E38" column="E" />
+      <cell ref="F38" column="F" />
+    </row>
+    <row number="39">
+      <cell ref="A39" column="A">0.48611111111111044</cell>
+      <cell ref="B39" column="B">0.36111111111111094</cell>
+      <cell ref="C39" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D39" column="D" />
+      <cell ref="E39" column="E" />
+      <cell ref="F39" column="F" />
+    </row>
+    <row number="40">
+      <cell ref="A40" column="A">0.49305555555555486</cell>
+      <cell ref="B40" column="B">0.36805555555555536</cell>
+      <cell ref="C40" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D40" column="D" />
+      <cell ref="E40" column="E" />
+      <cell ref="F40" column="F" />
+    </row>
+    <row number="41">
+      <cell ref="A41" column="A">0.49999999999999928</cell>
+      <cell ref="B41" column="B">0.37499999999999978</cell>
+      <cell ref="C41" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D41" column="D" />
+      <cell ref="E41" column="E" type="s">سورة الكهف+ فترة أذان  صلاة الجمعة من مكة المكرمة</cell>
+      <cell ref="F41" column="F" />
+    </row>
+    <row number="42">
+      <cell ref="A42" column="A">0.52083333333333259</cell>
+      <cell ref="B42" column="B">0.39583333333333309</cell>
+      <cell ref="C42" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D42" column="D" />
+      <cell ref="E42" column="E" />
+      <cell ref="F42" column="F" />
+    </row>
+    <row number="43">
+      <cell ref="A43" column="A">0.54166666666666596</cell>
+      <cell ref="B43" column="B">0.41666666666666641</cell>
+      <cell ref="C43" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D43" column="D" />
+      <cell ref="E43" column="E" />
+      <cell ref="F43" column="F" />
+    </row>
+    <row number="44">
+      <cell ref="A44" column="A">0.54861111111111038</cell>
+      <cell ref="B44" column="B">0.42361111111111083</cell>
+      <cell ref="C44" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D44" column="D" />
+      <cell ref="E44" column="E" />
+      <cell ref="F44" column="F" />
+    </row>
+    <row number="45">
+      <cell ref="A45" column="A">0.5555555555555548</cell>
+      <cell ref="B45" column="B">0.43055555555555525</cell>
+      <cell ref="C45" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D45" column="D" />
+      <cell ref="E45" column="E" />
+      <cell ref="F45" column="F" />
+    </row>
+    <row number="46">
+      <cell ref="A46" column="A" formula="SUM(A45+C45)">0.56249999999999922</cell>
+      <cell ref="B46" column="B" formula="SUM(B45+C45)">0.43749999999999967</cell>
+      <cell ref="C46" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D46" column="D" />
+      <cell ref="E46" column="E" />
+      <cell ref="F46" column="F" />
+    </row>
+    <row number="47">
+      <cell ref="A47" column="A">0.56944444444444364</cell>
+      <cell ref="B47" column="B">0.44444444444444409</cell>
+      <cell ref="C47" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D47" column="D" />
+      <cell ref="E47" column="E" />
+      <cell ref="F47" column="F" />
+    </row>
+    <row number="48">
+      <cell ref="A48" column="A">0.57638888888888806</cell>
+      <cell ref="B48" column="B">0.45138888888888851</cell>
+      <cell ref="C48" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D48" column="D" />
+      <cell ref="E48" column="E" />
+      <cell ref="F48" column="F" />
+    </row>
+    <row number="49">
+      <cell ref="A49" column="A">0.58333333333333248</cell>
+      <cell ref="B49" column="B">0.45833333333333293</cell>
+      <cell ref="C49" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D49" column="D" />
+      <cell ref="E49" column="E" />
+      <cell ref="F49" column="F" />
+    </row>
+    <row number="50">
+      <cell ref="A50" column="A">0.5902777777777769</cell>
+      <cell ref="B50" column="B">0.46527777777777735</cell>
+      <cell ref="C50" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D50" column="D" />
+      <cell ref="E50" column="E" />
+      <cell ref="F50" column="F" />
+    </row>
+    <row number="51">
+      <cell ref="A51" column="A">0.59722222222222132</cell>
+      <cell ref="B51" column="B">0.47222222222222177</cell>
+      <cell ref="C51" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D51" column="D" />
+      <cell ref="E51" column="E" />
+      <cell ref="F51" column="F" />
+    </row>
+    <row number="52">
+      <cell ref="A52" column="A">0.60416666666666574</cell>
+      <cell ref="B52" column="B">0.47916666666666619</cell>
+      <cell ref="C52" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D52" column="D" />
+      <cell ref="E52" column="E" />
+      <cell ref="F52" column="F" />
+    </row>
+    <row number="53">
+      <cell ref="A53" column="A">0.61111111111111016</cell>
+      <cell ref="B53" column="B">0.48611111111111061</cell>
+      <cell ref="C53" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D53" column="D" />
+      <cell ref="E53" column="E" />
+      <cell ref="F53" column="F" />
+    </row>
+    <row number="54">
+      <cell ref="A54" column="A">0.61805555555555458</cell>
+      <cell ref="B54" column="B">0.49305555555555503</cell>
+      <cell ref="C54" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D54" column="D" />
+      <cell ref="E54" column="E" />
+      <cell ref="F54" column="F" />
+    </row>
+    <row number="55">
+      <cell ref="A55" column="A">0.624999999999999</cell>
+      <cell ref="B55" column="B">0.49999999999999944</cell>
+      <cell ref="C55" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D55" column="D" />
+      <cell ref="E55" column="E" />
+      <cell ref="F55" column="F" />
+    </row>
+    <row number="56">
+      <cell ref="A56" column="A">0.63194444444444342</cell>
+      <cell ref="B56" column="B">0.50694444444444386</cell>
+      <cell ref="C56" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D56" column="D" />
+      <cell ref="E56" column="E" />
+      <cell ref="F56" column="F" />
+    </row>
+    <row number="57">
+      <cell ref="A57" column="A">0.63888888888888784</cell>
+      <cell ref="B57" column="B">0.51388888888888828</cell>
+      <cell ref="C57" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D57" column="D" />
+      <cell ref="E57" column="E" />
+      <cell ref="F57" column="F" />
+    </row>
+    <row number="58">
+      <cell ref="A58" column="A">0.64583333333333226</cell>
+      <cell ref="B58" column="B">0.5208333333333327</cell>
+      <cell ref="C58" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D58" column="D" />
+      <cell ref="E58" column="E" />
+      <cell ref="F58" column="F" />
+    </row>
+    <row number="59">
+      <cell ref="A59" column="A">0.65277777777777668</cell>
+      <cell ref="B59" column="B">0.52777777777777712</cell>
+      <cell ref="C59" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D59" column="D" />
+      <cell ref="E59" column="E" />
+      <cell ref="F59" column="F" />
+    </row>
+    <row number="60">
+      <cell ref="A60" column="A">0.6597222222222211</cell>
+      <cell ref="B60" column="B">0.53472222222222154</cell>
+      <cell ref="C60" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D60" column="D" />
+      <cell ref="E60" column="E" />
+      <cell ref="F60" column="F" />
+    </row>
+    <row number="61">
+      <cell ref="A61" column="A">0.66666666666666552</cell>
+      <cell ref="B61" column="B">0.54166666666666596</cell>
+      <cell ref="C61" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D61" column="D" />
+      <cell ref="E61" column="E" />
+      <cell ref="F61" column="F" />
+    </row>
+    <row number="62">
+      <cell ref="A62" column="A">0.67361111111110994</cell>
+      <cell ref="B62" column="B">0.54861111111111038</cell>
+      <cell ref="C62" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D62" column="D" />
+      <cell ref="E62" column="E" />
+      <cell ref="F62" column="F" />
+    </row>
+    <row number="63">
+      <cell ref="A63" column="A">0.68055555555555436</cell>
+      <cell ref="B63" column="B">0.5555555555555548</cell>
+      <cell ref="C63" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D63" column="D" />
+      <cell ref="E63" column="E" />
+      <cell ref="F63" column="F" />
+    </row>
+    <row number="64">
+      <cell ref="A64" column="A">0.68749999999999878</cell>
+      <cell ref="B64" column="B">0.56249999999999922</cell>
+      <cell ref="C64" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D64" column="D" />
+      <cell ref="E64" column="E" />
+      <cell ref="F64" column="F" />
+    </row>
+    <row number="65">
+      <cell ref="A65" column="A">0.16666666666666666</cell>
+      <cell ref="B65" column="B">4.1666666666666664E-2</cell>
+      <cell ref="C65" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D65" column="D" type="s"> أذان وصلاة الفجر من المدينة المنورة (04:04  إلى 04:03) </cell>
+      <cell ref="E65" column="E" type="s"> أذان وصلاة الفجر من المدينة المنورة (04:04  إلى 04:03) </cell>
+      <cell ref="F65" column="F" type="s"> أذان وصلاة الفجر من المدينة المنورة (04:04  إلى 04:03) </cell>
+    </row>
+    <row number="66">
+      <cell ref="A66" column="A" formula="SUM(A65+C65)">0.1875</cell>
+      <cell ref="B66" column="B" formula="SUM(B65+C65)">6.25E-2</cell>
+      <cell ref="C66" column="C">3.4722222222222224E-2</cell>
+      <cell ref="D66" column="D" type="s">وثائقي فيلم البيت العتيق  2  R1</cell>
+      <cell ref="E66" column="E" type="s">وثائقي فيلم المدينة خير لهم لو كانوا يعلمون  71 R1</cell>
+      <cell ref="F66" column="F" type="s">وثائقي فيلم البيت العتيق  2  R1</cell>
+    </row>
+    <row number="67">
+      <cell ref="A67" column="A" formula="SUM(A66+C66)">0.22222222222222221</cell>
+      <cell ref="B67" column="B" formula="SUM(B66+C66)">9.7222222222222224E-2</cell>
+      <cell ref="C67" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D67" column="D" type="s">كنت واصبحت 778   R1</cell>
+      <cell ref="E67" column="E" type="s">كنت واصبحت 778   R1</cell>
+      <cell ref="F67" column="F" type="s">كنت واصبحت 778   R1</cell>
+    </row>
+    <row number="68">
+      <cell ref="A68" column="A" formula="SUM(A67+C67)">0.24305555555555555</cell>
+      <cell ref="B68" column="B" formula="SUM(B67+C67)">0.11805555555555555</cell>
+      <cell ref="C68" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D68" column="D" type="s"> الحج في ذاكرتهم  - وائل رفيق  801  R1</cell>
+      <cell ref="E68" column="E" type="s"> الحج في ذاكرتهم  - وائل رفيق  801  R1</cell>
+      <cell ref="F68" column="F" type="s"> الحج في ذاكرتهم  - وائل رفيق  801  R1</cell>
+    </row>
+    <row number="69">
+      <cell ref="A69" column="A">0.2638888888888889</cell>
+      <cell ref="B69" column="B">0.1388888888888889</cell>
+      <cell ref="C69" column="C">3.125E-2</cell>
+      <cell ref="D69" column="D" type="s"> ليالي الفرح 892   R1</cell>
+      <cell ref="E69" column="E" type="s"> ليالي الفرح 892   R1</cell>
+      <cell ref="F69" column="F" type="s"> ليالي الفرح 892   R1</cell>
+    </row>
+    <row number="70">
+      <cell ref="A70" column="A">0.2951388888888889</cell>
+      <cell ref="B70" column="B">0.1701388888888889</cell>
+      <cell ref="C70" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D70" column="D" type="s">سهر عربية من المغرب 884   R1</cell>
+      <cell ref="E70" column="E" type="s">سهر عربية من المغرب 884   R1</cell>
+      <cell ref="F70" column="F" type="s">سهر عربية من المغرب 884   R1</cell>
+    </row>
+    <row number="71">
+      <cell ref="A71" column="A">0.33680555555555558</cell>
+      <cell ref="B71" column="B">0.21180555555555555</cell>
+      <cell ref="C71" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D71" column="D" type="s"> فضاءات سعودية 747  R2</cell>
+      <cell ref="E71" column="E" type="s"> فضاءات سعودية 747  R2</cell>
+      <cell ref="F71" column="F" type="s"> فضاءات سعودية 747  R2</cell>
+    </row>
+    <row number="72">
+      <cell ref="A72" column="A">0.35416666666666669</cell>
+      <cell ref="B72" column="B">0.22916666666666666</cell>
+      <cell ref="C72" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D72" column="D" type="s"> أربح مع اقرأ - حلقات الحج  806   R2</cell>
+      <cell ref="E72" column="E" type="s"> أربح مع اقرأ - حلقات الحج  806   R2</cell>
+      <cell ref="F72" column="F" type="s"> أربح مع اقرأ - حلقات الحج  806   R2</cell>
+    </row>
+    <row number="73">
+      <cell ref="A73" column="A">0.3611111111111111</cell>
+      <cell ref="B73" column="B">0.2361111111111111</cell>
+      <cell ref="C73" column="C">3.472222222222222E-3</cell>
+      <cell ref="D73" column="D" type="s">وهذا البلد الامين 738   R2</cell>
+      <cell ref="E73" column="E" type="s">وهذا البلد الامين 738   R2</cell>
+      <cell ref="F73" column="F" type="s">وهذا البلد الامين 738   R2</cell>
+    </row>
+    <row number="74">
+      <cell ref="A74" column="A">0.36458333333333331</cell>
+      <cell ref="B74" column="B">0.23958333333333331</cell>
+      <cell ref="C74" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D74" column="D" type="s">فيلم كسوة الكعبة 979   R2</cell>
+      <cell ref="E74" column="E" type="s">مساجد في التاريخ حلقة مختاره مسجد الخيف 22 + وثائقي الجمرات 750   R2</cell>
+      <cell ref="F74" column="F" type="s">فيلم كسوة الكعبة 979   R2</cell>
+    </row>
+    <row number="75">
+      <cell ref="A75" column="A">0.37847222222222221</cell>
+      <cell ref="B75" column="B">0.25347222222222221</cell>
+      <cell ref="C75" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D75" column="D" type="s">قضايا الحج - الهام شاهين 590   R2</cell>
+      <cell ref="E75" column="E" type="s">قضايا الحج - الهام شاهين 590   R2</cell>
+      <cell ref="F75" column="F" type="s">قضايا الحج - الهام شاهين 590   R2</cell>
+    </row>
+    <row number="76">
+      <cell ref="A76" column="A">0.39930555555555552</cell>
+      <cell ref="B76" column="B">0.27430555555555552</cell>
+      <cell ref="C76" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D76" column="D" type="s"> أناشيد المرعشلي 781   R2</cell>
+      <cell ref="E76" column="E" type="s"> أناشيد المرعشلي 781   R2</cell>
+      <cell ref="F76" column="F" type="s"> أناشيد المرعشلي 781   R2</cell>
+    </row>
+    <row number="77">
+      <cell ref="A77" column="A">0.41319444444444442</cell>
+      <cell ref="B77" column="B">0.28819444444444442</cell>
+      <cell ref="C77" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D77" column="D" type="s">ملحمة الحج 246  R2</cell>
+      <cell ref="E77" column="E" type="s">ملحمة الحج 246  R2</cell>
+      <cell ref="F77" column="F" type="s">ملحمة الحج 246  R2</cell>
+    </row>
+    <row number="78">
+      <cell ref="A78" column="A">0.43402777777777773</cell>
+      <cell ref="B78" column="B">0.30902777777777773</cell>
+      <cell ref="C78" column="C">3.472222222222222E-3</cell>
+      <cell ref="D78" column="D" type="s">حروف والوان  745   R2</cell>
+      <cell ref="E78" column="E" type="s">حروف والوان  745   R2</cell>
+      <cell ref="F78" column="F" type="s">حروف والوان  745   R2</cell>
+    </row>
+    <row number="79">
+      <cell ref="A79" column="A">0.43749999999999994</cell>
+      <cell ref="B79" column="B">0.31249999999999994</cell>
+      <cell ref="C79" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D79" column="D" type="s">رحلة في مدينة  92  R2</cell>
+      <cell ref="E79" column="E" type="s">رحلة في مدينة  92  R2</cell>
+      <cell ref="F79" column="F" type="s">رحلة في مدينة  92  R2</cell>
+    </row>
+    <row number="80">
+      <cell ref="A80" column="A">0.45486111111111105</cell>
+      <cell ref="B80" column="B">0.32986111111111105</cell>
+      <cell ref="C80" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D80" column="D" type="s">الفن المعماري  في الحجاز 860   R2</cell>
+      <cell ref="E80" column="E" type="s">الفن المعماري  في الحجاز 860   R2</cell>
+      <cell ref="F80" column="F" type="s">الفن المعماري  في الحجاز 860   R2</cell>
+    </row>
+    <row number="81">
+      <cell ref="A81" column="A">0.47222222222222215</cell>
+      <cell ref="B81" column="B">0.34722222222222215</cell>
+      <cell ref="C81" column="C">3.4722222222222224E-2</cell>
+      <cell ref="D81" column="D" type="s">وثائقي فيلم البيت العتيق  2  R2</cell>
+      <cell ref="E81" column="E" type="s">وثائقي فيلم المدينة خير لهم لو كانوا يعلمون  71 R2</cell>
+      <cell ref="F81" column="F" type="s">وثائقي فيلم البيت العتيق  2  R2</cell>
+    </row>
+    <row number="82">
+      <cell ref="A82" column="A">0.50694444444444442</cell>
+      <cell ref="B82" column="B">0.38194444444444436</cell>
+      <cell ref="C82" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D82" column="D" type="s">كنت واصبحت 778   R2</cell>
+      <cell ref="E82" column="E" type="s">كنت واصبحت 778   R2</cell>
+      <cell ref="F82" column="F" type="s">كنت واصبحت 778   R2</cell>
+    </row>
+    <row number="83">
+      <cell ref="A83" column="A">0.52777777777777779</cell>
+      <cell ref="B83" column="B">0.40277777777777768</cell>
+      <cell ref="C83" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D83" column="D" type="s"> الحج في ذاكرتهم  - وائل رفيق  801  R2</cell>
+      <cell ref="E83" column="E" type="s"> الحج في ذاكرتهم  - وائل رفيق  801  R2</cell>
+      <cell ref="F83" column="F" type="s"> الحج في ذاكرتهم  - وائل رفيق  801  R2</cell>
+    </row>
+    <row number="84">
+      <cell ref="A84" column="A">0.54861111111111116</cell>
+      <cell ref="B84" column="B">0.42361111111111099</cell>
+      <cell ref="C84" column="C">3.125E-2</cell>
+      <cell ref="D84" column="D" type="s"> ليالي الفرح 892   R2</cell>
+      <cell ref="E84" column="E" type="s"> ليالي الفرح 892   R2</cell>
+      <cell ref="F84" column="F" type="s"> ليالي الفرح 892   R2</cell>
+    </row>
+    <row number="85">
+      <cell ref="A85" column="A">0.57986111111111116</cell>
+      <cell ref="B85" column="B">0.45486111111111099</cell>
+      <cell ref="C85" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D85" column="D" type="s">سهر عربية من المغرب 884   R2</cell>
+      <cell ref="E85" column="E" type="s">سهر عربية من المغرب 884   R2</cell>
+      <cell ref="F85" column="F" type="s">سهر عربية من المغرب 884   R2</cell>
+    </row>
+    <row number="86">
+      <cell ref="A86" column="A" formula="SUM(A85+C85)">0.62152777777777779</cell>
+      <cell ref="B86" column="B" formula="SUM(B85+C85)">0.49652777777777768</cell>
+      <cell ref="C86" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D86" column="D" type="s"> أناشيد المرعشلي 781   R3</cell>
+      <cell ref="E86" column="E" type="s"> أناشيد المرعشلي 781   R3</cell>
+      <cell ref="F86" column="F" type="s"> أناشيد المرعشلي 781   R3</cell>
+    </row>
+    <row number="87">
+      <cell ref="A87" column="A">0.63541666666666663</cell>
+      <cell ref="B87" column="B">0.51041666666666652</cell>
+      <cell ref="C87" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D87" column="D" type="s">فيلم كسوة الكعبة 979   R3</cell>
+      <cell ref="E87" column="E" type="s">مساجد في التاريخ حلقة مختاره مسجد الخيف 22 + وثائقي الجمرات 750   R3</cell>
+      <cell ref="F87" column="F" type="s">فيلم كسوة الكعبة 979   R3</cell>
+    </row>
+    <row number="88">
+      <cell ref="A88" column="A" formula="SUM(A87+C87)">0.64930555555555547</cell>
+      <cell ref="B88" column="B" formula="SUM(B87+C87)">0.52430555555555536</cell>
+      <cell ref="C88" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D88" column="D" type="s">ملحمة الحج 246  R3</cell>
+      <cell ref="E88" column="E" type="s">ملحمة الحج 246  R3</cell>
+      <cell ref="F88" column="F" type="s">ملحمة الحج 246  R3</cell>
+    </row>
+  </sheet>
+</workbook>

@@ -1,0 +1,839 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook source_file="الخريطة البرامجية لقناة اقرأ الرقمية (1-30) يونيو 2026م  - نهائي 1   EX 2.xlsx">
+  <metadata>
+    <converted_at>2026-05-13T13:16:55</converted_at>
+    <sheet_count>2</sheet_count>
+  </metadata>
+  <sheet index="1" name="خريطة شهر يونيو  2026 (1) ">
+    <row number="1">
+      <cell ref="A1" column="A" type="s">مكه</cell>
+      <cell ref="B1" column="B" type="s">GMT</cell>
+      <cell ref="C1" column="C" type="s">المده </cell>
+      <cell ref="D1" column="D" type="s">الاحد</cell>
+      <cell ref="E1" column="E" type="s">الاثنين</cell>
+      <cell ref="F1" column="F" type="s">الثلاثاء</cell>
+      <cell ref="G1" column="G" type="s">الاربعاء</cell>
+      <cell ref="H1" column="H" type="s">الخميس</cell>
+      <cell ref="I1" column="I" type="s">الجمعة</cell>
+      <cell ref="J1" column="J" type="s">السبت</cell>
+    </row>
+    <row number="2">
+      <cell ref="A2" column="A">0.66666666666666663</cell>
+      <cell ref="B2" column="B">0.54166666666666663</cell>
+      <cell ref="C2" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D2" column="D" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963</cell>
+      <cell ref="E2" column="E" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963</cell>
+      <cell ref="F2" column="F" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963</cell>
+      <cell ref="G2" column="G" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963</cell>
+      <cell ref="H2" column="H" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963</cell>
+      <cell ref="I2" column="I" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963</cell>
+      <cell ref="J2" column="J" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963</cell>
+    </row>
+    <row number="3">
+      <cell ref="A3" column="A" formula="SUM(A2+C2)">0.67361111111111105</cell>
+      <cell ref="B3" column="B" formula="SUM(B2+C2)">0.54861111111111105</cell>
+      <cell ref="C3" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D3" column="D" type="s">روح الاسرة  - د. غازي الشمري 966</cell>
+      <cell ref="E3" column="E" type="s">روح الاسرة  - د. غازي الشمري 966</cell>
+      <cell ref="F3" column="F" type="s">روح الاسرة  - د. غازي الشمري 966</cell>
+      <cell ref="G3" column="G" type="s">روح الاسرة  - د. غازي الشمري 966</cell>
+      <cell ref="H3" column="H" type="s">روح الاسرة  - د. غازي الشمري 966</cell>
+      <cell ref="I3" column="I" type="s">روح الاسرة  - د. غازي الشمري 966</cell>
+      <cell ref="J3" column="J" type="s">روح الاسرة  - د. غازي الشمري 966</cell>
+    </row>
+    <row number="4">
+      <cell ref="A4" column="A" formula="SUM(A3+C3)">0.68055555555555547</cell>
+      <cell ref="B4" column="B" formula="SUM(B3+C3)">0.55555555555555547</cell>
+      <cell ref="C4" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D4" column="D" type="s">مع المصطفى - الشيخ د. سعد الشثري 152</cell>
+      <cell ref="E4" column="E" type="s">مع المصطفى - الشيخ د. سعد الشثري 152</cell>
+      <cell ref="F4" column="F" type="s">مع المصطفى - الشيخ د. سعد الشثري 152</cell>
+      <cell ref="G4" column="G" type="s">مع المصطفى - الشيخ د. سعد الشثري 152</cell>
+      <cell ref="H4" column="H" type="s">مع المصطفى - الشيخ د. سعد الشثري 152</cell>
+      <cell ref="I4" column="I" type="s">مع المصطفى - الشيخ د. سعد الشثري 152</cell>
+      <cell ref="J4" column="J" type="s">مع المصطفى - الشيخ د. سعد الشثري 152</cell>
+    </row>
+    <row number="5">
+      <cell ref="A5" column="A">0.68749999999999989</cell>
+      <cell ref="B5" column="B">0.56249999999999989</cell>
+      <cell ref="C5" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D5" column="D" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693</cell>
+      <cell ref="E5" column="E" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693</cell>
+      <cell ref="F5" column="F" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693</cell>
+      <cell ref="G5" column="G" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693</cell>
+      <cell ref="H5" column="H" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693</cell>
+      <cell ref="I5" column="I" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693</cell>
+      <cell ref="J5" column="J" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693</cell>
+    </row>
+    <row number="6">
+      <cell ref="A6" column="A">0.69444444444444431</cell>
+      <cell ref="B6" column="B">0.56944444444444431</cell>
+      <cell ref="C6" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D6" column="D" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212</cell>
+      <cell ref="E6" column="E" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212</cell>
+      <cell ref="F6" column="F" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212</cell>
+      <cell ref="G6" column="G" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212</cell>
+      <cell ref="H6" column="H" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212</cell>
+      <cell ref="I6" column="I" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212</cell>
+      <cell ref="J6" column="J" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212</cell>
+    </row>
+    <row number="7">
+      <cell ref="A7" column="A">0.70138888888888873</cell>
+      <cell ref="B7" column="B">0.57638888888888873</cell>
+      <cell ref="C7" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D7" column="D" type="s">انوار  - راضي سعيد 44</cell>
+      <cell ref="E7" column="E" type="s">انوار  - راضي سعيد 44</cell>
+      <cell ref="F7" column="F" type="s">انوار  - راضي سعيد 44</cell>
+      <cell ref="G7" column="G" type="s">انوار  - راضي سعيد 44</cell>
+      <cell ref="H7" column="H" type="s">انوار  - راضي سعيد 44</cell>
+      <cell ref="I7" column="I" type="s">انوار  - راضي سعيد 44</cell>
+      <cell ref="J7" column="J" type="s">انوار  - راضي سعيد 44</cell>
+    </row>
+    <row number="8">
+      <cell ref="A8" column="A">0.7222222222222221</cell>
+      <cell ref="B8" column="B">0.5972222222222221</cell>
+      <cell ref="C8" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D8" column="D" type="s">احسن القصص - د. سعيد القاضي  43</cell>
+      <cell ref="E8" column="E" type="s">احسن القصص - د. سعيد القاضي  43</cell>
+      <cell ref="F8" column="F" type="s">احسن القصص - د. سعيد القاضي  43</cell>
+      <cell ref="G8" column="G" type="s">احسن القصص - د. سعيد القاضي  43</cell>
+      <cell ref="H8" column="H" type="s">احسن القصص - د. سعيد القاضي  43</cell>
+      <cell ref="I8" column="I" type="s">احسن القصص - د. سعيد القاضي  43</cell>
+      <cell ref="J8" column="J" type="s">احسن القصص - د. سعيد القاضي  43</cell>
+    </row>
+    <row number="9">
+      <cell ref="A9" column="A">0.73263888888888873</cell>
+      <cell ref="B9" column="B">0.60763888888888873</cell>
+      <cell ref="C9" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D9" column="D" type="s">السراج المنير  - الشيخ د. علي جمعة  852</cell>
+      <cell ref="E9" column="E" type="s">السراج المنير  - الشيخ د. علي جمعة  852</cell>
+      <cell ref="F9" column="F" type="s">السراج المنير  - الشيخ د. علي جمعة  852</cell>
+      <cell ref="G9" column="G" type="s">السراج المنير  - الشيخ د. علي جمعة  852</cell>
+      <cell ref="H9" column="H" type="s">السراج المنير  - الشيخ د. علي جمعة  852</cell>
+      <cell ref="I9" column="I" type="s">السراج المنير  - الشيخ د. علي جمعة  852</cell>
+      <cell ref="J9" column="J" type="s">السراج المنير  - الشيخ د. علي جمعة  852</cell>
+    </row>
+    <row number="10">
+      <cell ref="A10" column="A">0.74999999999999989</cell>
+      <cell ref="B10" column="B">0.62499999999999989</cell>
+      <cell ref="C10" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D10" column="D" type="s">نور  - د. محمد القايدي 481</cell>
+      <cell ref="E10" column="E" type="s">نور  - د. محمد القايدي 481</cell>
+      <cell ref="F10" column="F" type="s">نور  - د. محمد القايدي 481</cell>
+      <cell ref="G10" column="G" type="s">نور  - د. محمد القايدي 481</cell>
+      <cell ref="H10" column="H" type="s">نور  - د. محمد القايدي 481</cell>
+      <cell ref="I10" column="I" type="s">نور  - د. محمد القايدي 481</cell>
+      <cell ref="J10" column="J" type="s">نور  - د. محمد القايدي 481</cell>
+    </row>
+    <row number="11">
+      <cell ref="A11" column="A">0.75694444444444431</cell>
+      <cell ref="B11" column="B">0.63194444444444431</cell>
+      <cell ref="C11" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D11" column="D" type="s">خلف الجدران  - العقيد خضر ال خطاب 450</cell>
+      <cell ref="E11" column="E" type="s">خلف الجدران  - العقيد خضر ال خطاب 450</cell>
+      <cell ref="F11" column="F" type="s">خلف الجدران  - العقيد خضر ال خطاب 450</cell>
+      <cell ref="G11" column="G" type="s">خلف الجدران  - العقيد خضر ال خطاب 450</cell>
+      <cell ref="H11" column="H" type="s">خلف الجدران  - العقيد خضر ال خطاب 450</cell>
+      <cell ref="I11" column="I" type="s">خلف الجدران  - العقيد خضر ال خطاب 450</cell>
+      <cell ref="J11" column="J" type="s">خلف الجدران  - العقيد خضر ال خطاب 450</cell>
+    </row>
+    <row number="12">
+      <cell ref="A12" column="A">0.76736111111111094</cell>
+      <cell ref="B12" column="B">0.64236111111111094</cell>
+      <cell ref="C12" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D12" column="D" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277</cell>
+      <cell ref="E12" column="E" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277</cell>
+      <cell ref="F12" column="F" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277</cell>
+      <cell ref="G12" column="G" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277</cell>
+      <cell ref="H12" column="H" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277</cell>
+      <cell ref="I12" column="I" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277</cell>
+      <cell ref="J12" column="J" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277</cell>
+    </row>
+    <row number="13">
+      <cell ref="A13" column="A">0.78124999999999978</cell>
+      <cell ref="B13" column="B">0.65624999999999978</cell>
+      <cell ref="C13" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D13" column="D" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565</cell>
+      <cell ref="E13" column="E" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565</cell>
+      <cell ref="F13" column="F" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565</cell>
+      <cell ref="G13" column="G" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565</cell>
+      <cell ref="H13" column="H" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565</cell>
+      <cell ref="I13" column="I" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565</cell>
+      <cell ref="J13" column="J" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565</cell>
+    </row>
+    <row number="14">
+      <cell ref="A14" column="A">0.79166666666666641</cell>
+      <cell ref="B14" column="B">0.66666666666666641</cell>
+      <cell ref="C14" column="C">2.7777777777777776E-2</cell>
+      <cell ref="D14" column="D" type="s">   نقل أذان وصلاة المغرب من مكة المكرمة </cell>
+      <cell ref="E14" column="E" type="s">   نقل أذان وصلاة المغرب من مكة المكرمة </cell>
+      <cell ref="F14" column="F" type="s">   نقل أذان وصلاة المغرب من مكة المكرمة </cell>
+      <cell ref="G14" column="G" type="s">   نقل أذان وصلاة المغرب من مكة المكرمة </cell>
+      <cell ref="H14" column="H" type="s">   نقل أذان وصلاة المغرب من مكة المكرمة </cell>
+      <cell ref="I14" column="I" type="s">   نقل أذان وصلاة المغرب من مكة المكرمة </cell>
+      <cell ref="J14" column="J" type="s">   نقل أذان وصلاة المغرب من مكة المكرمة </cell>
+    </row>
+    <row number="15">
+      <cell ref="A15" column="A">0.8194444444444442</cell>
+      <cell ref="B15" column="B">0.6944444444444442</cell>
+      <cell ref="C15" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D15" column="D" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127</cell>
+      <cell ref="E15" column="E" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127</cell>
+      <cell ref="F15" column="F" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127</cell>
+      <cell ref="G15" column="G" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127</cell>
+      <cell ref="H15" column="H" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127</cell>
+      <cell ref="I15" column="I" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127</cell>
+      <cell ref="J15" column="J" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127</cell>
+    </row>
+    <row number="16">
+      <cell ref="A16" column="A">0.82638888888888862</cell>
+      <cell ref="B16" column="B">0.70138888888888862</cell>
+      <cell ref="C16" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D16" column="D" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425</cell>
+      <cell ref="E16" column="E" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425</cell>
+      <cell ref="F16" column="F" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425</cell>
+      <cell ref="G16" column="G" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425</cell>
+      <cell ref="H16" column="H" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425</cell>
+      <cell ref="I16" column="I" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425</cell>
+      <cell ref="J16" column="J" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425</cell>
+    </row>
+    <row number="17">
+      <cell ref="A17" column="A">0.83680555555555525</cell>
+      <cell ref="B17" column="B">0.71180555555555525</cell>
+      <cell ref="C17" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D17" column="D" type="s">حكاية  - فيصل الكاف 282</cell>
+      <cell ref="E17" column="E" type="s">حكاية  - فيصل الكاف 282</cell>
+      <cell ref="F17" column="F" type="s">حكاية  - فيصل الكاف 282</cell>
+      <cell ref="G17" column="G" type="s">حكاية  - فيصل الكاف 282</cell>
+      <cell ref="H17" column="H" type="s">حكاية  - فيصل الكاف 282</cell>
+      <cell ref="I17" column="I" type="s">حكاية  - فيصل الكاف 282</cell>
+      <cell ref="J17" column="J" type="s">حكاية  - فيصل الكاف 282</cell>
+    </row>
+    <row number="18">
+      <cell ref="A18" column="A">0.84374999999999967</cell>
+      <cell ref="B18" column="B">0.71874999999999967</cell>
+      <cell ref="C18" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D18" column="D" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794</cell>
+      <cell ref="E18" column="E" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794</cell>
+      <cell ref="F18" column="F" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794</cell>
+      <cell ref="G18" column="G" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794</cell>
+      <cell ref="H18" column="H" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794</cell>
+      <cell ref="I18" column="I" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794</cell>
+      <cell ref="J18" column="J" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794</cell>
+    </row>
+    <row number="19">
+      <cell ref="A19" column="A">0.8541666666666663</cell>
+      <cell ref="B19" column="B">0.7291666666666663</cell>
+      <cell ref="C19" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D19" column="D" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة  </cell>
+      <cell ref="E19" column="E" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة  </cell>
+      <cell ref="F19" column="F" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة  </cell>
+      <cell ref="G19" column="G" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة  </cell>
+      <cell ref="H19" column="H" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة  </cell>
+      <cell ref="I19" column="I" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة  </cell>
+      <cell ref="J19" column="J" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة  </cell>
+    </row>
+    <row number="20">
+      <cell ref="A20" column="A">0.87499999999999967</cell>
+      <cell ref="B20" column="B">0.74999999999999967</cell>
+      <cell ref="C20" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D20" column="D" type="s">876 مشكلات من الحياة - د.عبد الله المصلح - </cell>
+      <cell ref="E20" column="E" type="s">العلم والايمان  جزء 2- د. مصطفى محمود  837</cell>
+      <cell ref="F20" column="F" type="s">876 مشكلات من الحياة - د.عبد الله المصلح - </cell>
+      <cell ref="G20" column="G" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - </cell>
+      <cell ref="H20" column="H" type="s"> عقد الياسمين   - اعتدال ادريس 468</cell>
+      <cell ref="I20" column="I" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - </cell>
+      <cell ref="J20" column="J" type="s">السوق  - الشيخ صالح كامل 120 ثم 123</cell>
+      <cell ref="K20" column="K" />
+      <cell ref="L20" column="L" />
+    </row>
+    <row number="21">
+      <cell ref="A21" column="A" formula="SUM(A20+C20)">0.9166666666666663</cell>
+      <cell ref="B21" column="B" formula="SUM(B20+C20)">0.7916666666666663</cell>
+      <cell ref="C21" column="C">5.5555555555555552E-2</cell>
+      <cell ref="D21" column="D" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377</cell>
+      <cell ref="E21" column="E" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377</cell>
+      <cell ref="F21" column="F" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377</cell>
+      <cell ref="G21" column="G" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377</cell>
+      <cell ref="H21" column="H" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377</cell>
+      <cell ref="I21" column="I" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377</cell>
+      <cell ref="J21" column="J" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377</cell>
+    </row>
+    <row number="22">
+      <cell ref="A22" column="A">0.97222222222222188</cell>
+      <cell ref="B22" column="B">0.84722222222222188</cell>
+      <cell ref="C22" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D22" column="D" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R1</cell>
+      <cell ref="E22" column="E" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R1</cell>
+      <cell ref="F22" column="F" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R1</cell>
+      <cell ref="G22" column="G" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R1</cell>
+      <cell ref="H22" column="H" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R1</cell>
+      <cell ref="I22" column="I" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R1</cell>
+      <cell ref="J22" column="J" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R1</cell>
+    </row>
+    <row number="23">
+      <cell ref="A23" column="A">0.9791666666666663</cell>
+      <cell ref="B23" column="B">0.8541666666666663</cell>
+      <cell ref="C23" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D23" column="D" type="s">روح الاسرة  - د. غازي الشمري 966  R1</cell>
+      <cell ref="E23" column="E" type="s">روح الاسرة  - د. غازي الشمري 966  R1</cell>
+      <cell ref="F23" column="F" type="s">روح الاسرة  - د. غازي الشمري 966  R1</cell>
+      <cell ref="G23" column="G" type="s">روح الاسرة  - د. غازي الشمري 966  R1</cell>
+      <cell ref="H23" column="H" type="s">روح الاسرة  - د. غازي الشمري 966  R1</cell>
+      <cell ref="I23" column="I" type="s">روح الاسرة  - د. غازي الشمري 966  R1</cell>
+      <cell ref="J23" column="J" type="s">روح الاسرة  - د. غازي الشمري 966  R1</cell>
+    </row>
+    <row number="24">
+      <cell ref="A24" column="A">0.98611111111111072</cell>
+      <cell ref="B24" column="B">0.86111111111111072</cell>
+      <cell ref="C24" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D24" column="D" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R1</cell>
+      <cell ref="E24" column="E" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R1</cell>
+      <cell ref="F24" column="F" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R1</cell>
+      <cell ref="G24" column="G" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R1</cell>
+      <cell ref="H24" column="H" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R1</cell>
+      <cell ref="I24" column="I" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R1</cell>
+      <cell ref="J24" column="J" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R1</cell>
+    </row>
+    <row number="25">
+      <cell ref="A25" column="A">0.99305555555555514</cell>
+      <cell ref="B25" column="B">0.86805555555555514</cell>
+      <cell ref="C25" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D25" column="D" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R1</cell>
+      <cell ref="E25" column="E" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R1</cell>
+      <cell ref="F25" column="F" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R1</cell>
+      <cell ref="G25" column="G" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R1</cell>
+      <cell ref="H25" column="H" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R1</cell>
+      <cell ref="I25" column="I" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R1</cell>
+      <cell ref="J25" column="J" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R1</cell>
+    </row>
+    <row number="26">
+      <cell ref="A26" column="A">0.99999999999999956</cell>
+      <cell ref="B26" column="B">0.87499999999999956</cell>
+      <cell ref="C26" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D26" column="D" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R1</cell>
+      <cell ref="E26" column="E" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R1</cell>
+      <cell ref="F26" column="F" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R1</cell>
+      <cell ref="G26" column="G" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R1</cell>
+      <cell ref="H26" column="H" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R1</cell>
+      <cell ref="I26" column="I" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R1</cell>
+      <cell ref="J26" column="J" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R1</cell>
+    </row>
+    <row number="27">
+      <cell ref="A27" column="A">1.006944444444444</cell>
+      <cell ref="B27" column="B">0.88194444444444398</cell>
+      <cell ref="C27" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D27" column="D" type="s">انوار  - راضي سعيد 44  R1</cell>
+      <cell ref="E27" column="E" type="s">انوار  - راضي سعيد 44  R1</cell>
+      <cell ref="F27" column="F" type="s">انوار  - راضي سعيد 44  R1</cell>
+      <cell ref="G27" column="G" type="s">انوار  - راضي سعيد 44  R1</cell>
+      <cell ref="H27" column="H" type="s">انوار  - راضي سعيد 44  R1</cell>
+      <cell ref="I27" column="I" type="s">انوار  - راضي سعيد 44  R1</cell>
+      <cell ref="J27" column="J" type="s">انوار  - راضي سعيد 44  R1</cell>
+    </row>
+    <row number="28">
+      <cell ref="A28" column="A">1.0277777777777772</cell>
+      <cell ref="B28" column="B">0.90277777777777735</cell>
+      <cell ref="C28" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D28" column="D" type="s">مشكلات من الحياة - الشيخ د. عبد الله المصلح  - 876- R1 </cell>
+      <cell ref="E28" column="E" type="s">العلم والايمان  جزء 2- د. مصطفى محمود  837 R1</cell>
+      <cell ref="F28" column="F" type="s">مشكلات من الحياة - الشيخ د. عبد الله المصلح  - 876- R1 </cell>
+      <cell ref="G28" column="G" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - R1</cell>
+      <cell ref="H28" column="H" type="s">عقد الياسمين   - اعتدال ادريس 468 R1 </cell>
+      <cell ref="I28" column="I" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - R1</cell>
+      <cell ref="J28" column="J" type="s">السوق  - الشيخ صالح كامل 120 ثم 123 R1</cell>
+    </row>
+    <row number="29">
+      <cell ref="A29" column="A" formula="SUM(A28+C28)">1.069444444444444</cell>
+      <cell ref="B29" column="B" formula="SUM(B28+C28)">0.94444444444444398</cell>
+      <cell ref="C29" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D29" column="D" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R1</cell>
+      <cell ref="E29" column="E" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R1</cell>
+      <cell ref="F29" column="F" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R1</cell>
+      <cell ref="G29" column="G" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R1</cell>
+      <cell ref="H29" column="H" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R1</cell>
+      <cell ref="I29" column="I" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R1</cell>
+      <cell ref="J29" column="J" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R1</cell>
+    </row>
+    <row number="30">
+      <cell ref="A30" column="A">1.0868055555555551</cell>
+      <cell ref="B30" column="B">0.96180555555555514</cell>
+      <cell ref="C30" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D30" column="D" type="s">نور  - د. محمد القايدي 481 R1</cell>
+      <cell ref="E30" column="E" type="s">نور  - د. محمد القايدي 481 R1</cell>
+      <cell ref="F30" column="F" type="s">نور  - د. محمد القايدي 481 R1</cell>
+      <cell ref="G30" column="G" type="s">نور  - د. محمد القايدي 481 R1</cell>
+      <cell ref="H30" column="H" type="s">نور  - د. محمد القايدي 481 R1</cell>
+      <cell ref="I30" column="I" type="s">نور  - د. محمد القايدي 481 R1</cell>
+      <cell ref="J30" column="J" type="s">نور  - د. محمد القايدي 481 R1</cell>
+    </row>
+    <row number="31">
+      <cell ref="A31" column="A">1.0937499999999996</cell>
+      <cell ref="B31" column="B">0.96874999999999956</cell>
+      <cell ref="C31" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D31" column="D" type="s">احسن القصص - د. سعيد القاضي  43 R1</cell>
+      <cell ref="E31" column="E" type="s">احسن القصص - د. سعيد القاضي  43 R1</cell>
+      <cell ref="F31" column="F" type="s">احسن القصص - د. سعيد القاضي  43 R1</cell>
+      <cell ref="G31" column="G" type="s">احسن القصص - د. سعيد القاضي  43 R1</cell>
+      <cell ref="H31" column="H" type="s">احسن القصص - د. سعيد القاضي  43 R1</cell>
+      <cell ref="I31" column="I" type="s">احسن القصص - د. سعيد القاضي  43 R1</cell>
+      <cell ref="J31" column="J" type="s">احسن القصص - د. سعيد القاضي  43 R1</cell>
+    </row>
+    <row number="32">
+      <cell ref="A32" column="A">1.1041666666666663</cell>
+      <cell ref="B32" column="B">0.97916666666666619</cell>
+      <cell ref="C32" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D32" column="D" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R1</cell>
+      <cell ref="E32" column="E" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R1</cell>
+      <cell ref="F32" column="F" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R1</cell>
+      <cell ref="G32" column="G" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R1</cell>
+      <cell ref="H32" column="H" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R1</cell>
+      <cell ref="I32" column="I" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R1</cell>
+      <cell ref="J32" column="J" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R1</cell>
+    </row>
+    <row number="33">
+      <cell ref="A33" column="A">1.1180555555555551</cell>
+      <cell ref="B33" column="B">0.99305555555555503</cell>
+      <cell ref="C33" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D33" column="D" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R1</cell>
+      <cell ref="E33" column="E" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R1</cell>
+      <cell ref="F33" column="F" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R1</cell>
+      <cell ref="G33" column="G" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R1</cell>
+      <cell ref="H33" column="H" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R1</cell>
+      <cell ref="I33" column="I" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R1</cell>
+      <cell ref="J33" column="J" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R1</cell>
+    </row>
+    <row number="34">
+      <cell ref="A34" column="A">1.1284722222222219</cell>
+      <cell ref="B34" column="B">1.0034722222222217</cell>
+      <cell ref="C34" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D34" column="D" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R1</cell>
+      <cell ref="E34" column="E" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R1</cell>
+      <cell ref="F34" column="F" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R1</cell>
+      <cell ref="G34" column="G" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R1</cell>
+      <cell ref="H34" column="H" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R1</cell>
+      <cell ref="I34" column="I" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R1</cell>
+      <cell ref="J34" column="J" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R1</cell>
+    </row>
+    <row number="35">
+      <cell ref="A35" column="A">1.1354166666666663</cell>
+      <cell ref="B35" column="B">1.0104166666666661</cell>
+      <cell ref="C35" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D35" column="D" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R1</cell>
+      <cell ref="E35" column="E" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R1</cell>
+      <cell ref="F35" column="F" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R1</cell>
+      <cell ref="G35" column="G" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R1</cell>
+      <cell ref="H35" column="H" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R1</cell>
+      <cell ref="I35" column="I" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R1</cell>
+      <cell ref="J35" column="J" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R1</cell>
+    </row>
+    <row number="36">
+      <cell ref="A36" column="A">1.145833333333333</cell>
+      <cell ref="B36" column="B">1.0208333333333328</cell>
+      <cell ref="C36" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D36" column="D" type="s">حكاية  - فيصل الكاف 282  R1</cell>
+      <cell ref="E36" column="E" type="s">حكاية  - فيصل الكاف 282  R1</cell>
+      <cell ref="F36" column="F" type="s">حكاية  - فيصل الكاف 282  R1</cell>
+      <cell ref="G36" column="G" type="s">حكاية  - فيصل الكاف 282  R1</cell>
+      <cell ref="H36" column="H" type="s">حكاية  - فيصل الكاف 282  R1</cell>
+      <cell ref="I36" column="I" type="s">حكاية  - فيصل الكاف 282  R1</cell>
+      <cell ref="J36" column="J" type="s">حكاية  - فيصل الكاف 282  R1</cell>
+    </row>
+    <row number="37">
+      <cell ref="A37" column="A">1.1527777777777775</cell>
+      <cell ref="B37" column="B">1.0277777777777772</cell>
+      <cell ref="C37" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D37" column="D" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R1</cell>
+      <cell ref="E37" column="E" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R1</cell>
+      <cell ref="F37" column="F" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R1</cell>
+      <cell ref="G37" column="G" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R1</cell>
+      <cell ref="H37" column="H" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R1</cell>
+      <cell ref="I37" column="I" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R1</cell>
+      <cell ref="J37" column="J" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R1</cell>
+    </row>
+    <row number="38">
+      <cell ref="A38" column="A">1.1631944444444442</cell>
+      <cell ref="B38" column="B">1.038194444444444</cell>
+      <cell ref="C38" column="C">3.472222222222222E-3</cell>
+      <cell ref="D38" column="D" type="s">تلاوات قرآنية </cell>
+      <cell ref="E38" column="E" type="s">تلاوات قرآنية </cell>
+      <cell ref="F38" column="F" type="s">تلاوات قرآنية </cell>
+      <cell ref="G38" column="G" type="s">تلاوات قرآنية </cell>
+      <cell ref="H38" column="H" type="s">تلاوات قرآنية </cell>
+      <cell ref="I38" column="I" type="s">تلاوات قرآنية </cell>
+      <cell ref="J38" column="J" type="s">تلاوات قرآنية </cell>
+    </row>
+    <row number="39" />
+    <row number="40" />
+    <row number="41" />
+    <row number="42" />
+    <row number="43" />
+  </sheet>
+  <sheet index="2" name="خريطة شهر  يونيو   2026+ (2)">
+    <row number="1">
+      <cell ref="A1" column="A" type="s">مكه</cell>
+      <cell ref="B1" column="B" type="s">GMT</cell>
+      <cell ref="C1" column="C" type="s">المده </cell>
+      <cell ref="D1" column="D" type="s">الاثنين</cell>
+      <cell ref="E1" column="E" type="s">الثلاثاء</cell>
+      <cell ref="F1" column="F" type="s">الاربعاء</cell>
+      <cell ref="G1" column="G" type="s">الخميس</cell>
+      <cell ref="H1" column="H" type="s">الجمعة</cell>
+      <cell ref="I1" column="I" type="s">السبت</cell>
+      <cell ref="J1" column="J" type="s">الأحد</cell>
+    </row>
+    <row number="2">
+      <cell ref="A2" column="A" formula="SUM('خريطة شهر يونيو  2026 (1) '!C38+'خريطة شهر يونيو  2026 (1) '!A38)">1.1666666666666665</cell>
+      <cell ref="B2" column="B" formula="SUM('خريطة شهر يونيو  2026 (1) '!C38+'خريطة شهر يونيو  2026 (1) '!B38)">1.0416666666666663</cell>
+      <cell ref="C2" column="C">3.8194444444444448E-2</cell>
+      <cell ref="D2" column="D" type="s">   أذان وصلاة الفجر من المدينة المنورة  (4:04  إلى 04:05)</cell>
+      <cell ref="E2" column="E" type="s">   أذان وصلاة الفجر من المدينة المنورة  (4:04  إلى 04:05)</cell>
+      <cell ref="F2" column="F" type="s">   أذان وصلاة الفجر من المدينة المنورة  (4:04  إلى 04:05)</cell>
+      <cell ref="G2" column="G" type="s">   أذان وصلاة الفجر من المدينة المنورة  (4:04  إلى 04:05)</cell>
+      <cell ref="H2" column="H" type="s">   أذان وصلاة الفجر من المدينة المنورة  (4:04  إلى 04:05)</cell>
+      <cell ref="I2" column="I" type="s">   أذان وصلاة الفجر من المدينة المنورة  (4:04  إلى 04:05)</cell>
+      <cell ref="J2" column="J" type="s">   أذان وصلاة الفجر من المدينة المنورة  (4:04  إلى 04:05)</cell>
+    </row>
+    <row number="3">
+      <cell ref="A3" column="A" formula="SUM(A2+C2)">1.2048611111111109</cell>
+      <cell ref="B3" column="B" formula="SUM(B2+C2)">1.0798611111111107</cell>
+      <cell ref="C3" column="C">5.5555555555555552E-2</cell>
+      <cell ref="D3" column="D" type="s"> عمار الارض   - مصطفى حسني - 376 ثم 377 R1</cell>
+      <cell ref="E3" column="E" type="s"> عمار الارض   - مصطفى حسني - 376 ثم 377 R1</cell>
+      <cell ref="F3" column="F" type="s"> عمار الارض   - مصطفى حسني - 376 ثم 377 R1</cell>
+      <cell ref="G3" column="G" type="s"> عمار الارض   - مصطفى حسني - 376 ثم 377 R1</cell>
+      <cell ref="H3" column="H" type="s"> عمار الارض   - مصطفى حسني - 376 ثم 377 R1</cell>
+      <cell ref="I3" column="I" type="s"> عمار الارض   - مصطفى حسني - 376 ثم 377 R1</cell>
+      <cell ref="J3" column="J" type="s"> عمار الارض   - مصطفى حسني - 376 ثم 377 R1</cell>
+    </row>
+    <row number="4">
+      <cell ref="A4" column="A" formula="SUM(A3+C3)">1.2604166666666665</cell>
+      <cell ref="B4" column="B" formula="SUM(B3+C3)">1.1354166666666663</cell>
+      <cell ref="C4" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D4" column="D" type="s">مشكلات من الحياة - الشيخ د. عبد الله المصلح  - 876- R2 </cell>
+      <cell ref="E4" column="E" type="s">العلم والايمان  جزء 2- د. مصطفى محمود  837 R2</cell>
+      <cell ref="F4" column="F" type="s">مشكلات من الحياة - الشيخ د. عبد الله المصلح  - 876- R2 </cell>
+      <cell ref="G4" column="G" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - R2</cell>
+      <cell ref="H4" column="H" type="s">عقد الياسمين   - اعتدال ادريس 468 R2 </cell>
+      <cell ref="I4" column="I" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - R2</cell>
+      <cell ref="J4" column="J" type="s">السوق  - الشيخ صالح كامل 120 ثم 123 R2</cell>
+    </row>
+    <row number="5">
+      <cell ref="A5" column="A" formula="SUM(A4+C4)">1.3020833333333333</cell>
+      <cell ref="B5" column="B" formula="SUM(B4+C4)">1.177083333333333</cell>
+      <cell ref="C5" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D5" column="D" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد </cell>
+      <cell ref="E5" column="E" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد </cell>
+      <cell ref="F5" column="F" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد </cell>
+      <cell ref="G5" column="G" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد </cell>
+      <cell ref="H5" column="H" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد </cell>
+      <cell ref="I5" column="I" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد </cell>
+      <cell ref="J5" column="J" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد </cell>
+    </row>
+    <row number="6">
+      <cell ref="A6" column="A">1.34375</cell>
+      <cell ref="B6" column="B">1.2187499999999998</cell>
+      <cell ref="C6" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D6" column="D" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R2</cell>
+      <cell ref="E6" column="E" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R2</cell>
+      <cell ref="F6" column="F" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R2</cell>
+      <cell ref="G6" column="G" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R2</cell>
+      <cell ref="H6" column="H" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R2</cell>
+      <cell ref="I6" column="I" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R2</cell>
+      <cell ref="J6" column="J" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R2</cell>
+    </row>
+    <row number="7">
+      <cell ref="A7" column="A">1.3506944444444444</cell>
+      <cell ref="B7" column="B">1.2256944444444442</cell>
+      <cell ref="C7" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D7" column="D" type="s">روح الاسرة  - د. غازي الشمري 966  R2</cell>
+      <cell ref="E7" column="E" type="s">روح الاسرة  - د. غازي الشمري 966  R2</cell>
+      <cell ref="F7" column="F" type="s">روح الاسرة  - د. غازي الشمري 966  R2</cell>
+      <cell ref="G7" column="G" type="s">روح الاسرة  - د. غازي الشمري 966  R2</cell>
+      <cell ref="H7" column="H" type="s">روح الاسرة  - د. غازي الشمري 966  R2</cell>
+      <cell ref="I7" column="I" type="s">روح الاسرة  - د. غازي الشمري 966  R2</cell>
+      <cell ref="J7" column="J" type="s">روح الاسرة  - د. غازي الشمري 966  R2</cell>
+    </row>
+    <row number="8">
+      <cell ref="A8" column="A">1.3576388888888888</cell>
+      <cell ref="B8" column="B">1.2326388888888886</cell>
+      <cell ref="C8" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D8" column="D" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R2</cell>
+      <cell ref="E8" column="E" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R2</cell>
+      <cell ref="F8" column="F" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R2</cell>
+      <cell ref="G8" column="G" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R2</cell>
+      <cell ref="H8" column="H" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R2</cell>
+      <cell ref="I8" column="I" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R2</cell>
+      <cell ref="J8" column="J" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R2</cell>
+    </row>
+    <row number="9">
+      <cell ref="A9" column="A">1.3645833333333333</cell>
+      <cell ref="B9" column="B">1.239583333333333</cell>
+      <cell ref="C9" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D9" column="D" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R2</cell>
+      <cell ref="E9" column="E" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R2</cell>
+      <cell ref="F9" column="F" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R2</cell>
+      <cell ref="G9" column="G" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R2</cell>
+      <cell ref="H9" column="H" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R2</cell>
+      <cell ref="I9" column="I" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R2</cell>
+      <cell ref="J9" column="J" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R2</cell>
+    </row>
+    <row number="10">
+      <cell ref="A10" column="A">1.3715277777777777</cell>
+      <cell ref="B10" column="B">1.2465277777777775</cell>
+      <cell ref="C10" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D10" column="D" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R2</cell>
+      <cell ref="E10" column="E" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R2</cell>
+      <cell ref="F10" column="F" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R2</cell>
+      <cell ref="G10" column="G" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R2</cell>
+      <cell ref="H10" column="H" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R2</cell>
+      <cell ref="I10" column="I" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R2</cell>
+      <cell ref="J10" column="J" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R2</cell>
+    </row>
+    <row number="11">
+      <cell ref="A11" column="A">1.3784722222222221</cell>
+      <cell ref="B11" column="B">1.2534722222222219</cell>
+      <cell ref="C11" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D11" column="D" type="s">انوار  - راضي سعيد 44  R2</cell>
+      <cell ref="E11" column="E" type="s">انوار  - راضي سعيد 44  R2</cell>
+      <cell ref="F11" column="F" type="s">انوار  - راضي سعيد 44  R2</cell>
+      <cell ref="G11" column="G" type="s">انوار  - راضي سعيد 44  R2</cell>
+      <cell ref="H11" column="H" type="s">انوار  - راضي سعيد 44  R2</cell>
+      <cell ref="I11" column="I" type="s">انوار  - راضي سعيد 44  R2</cell>
+      <cell ref="J11" column="J" type="s">انوار  - راضي سعيد 44  R2</cell>
+    </row>
+    <row number="12">
+      <cell ref="A12" column="A">1.3993055555555554</cell>
+      <cell ref="B12" column="B">1.2743055555555551</cell>
+      <cell ref="C12" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D12" column="D" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R2</cell>
+      <cell ref="E12" column="E" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R2</cell>
+      <cell ref="F12" column="F" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R2</cell>
+      <cell ref="G12" column="G" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R2</cell>
+      <cell ref="H12" column="H" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R2</cell>
+      <cell ref="I12" column="I" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R2</cell>
+      <cell ref="J12" column="J" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R2</cell>
+    </row>
+    <row number="13">
+      <cell ref="A13" column="A">1.4166666666666665</cell>
+      <cell ref="B13" column="B">1.2916666666666663</cell>
+      <cell ref="C13" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D13" column="D" type="s">نور  - د. محمد القايدي 481 R2</cell>
+      <cell ref="E13" column="E" type="s">نور  - د. محمد القايدي 481 R2</cell>
+      <cell ref="F13" column="F" type="s">نور  - د. محمد القايدي 481 R2</cell>
+      <cell ref="G13" column="G" type="s">نور  - د. محمد القايدي 481 R2</cell>
+      <cell ref="H13" column="H" type="s">نور  - د. محمد القايدي 481 R2</cell>
+      <cell ref="I13" column="I" type="s">نور  - د. محمد القايدي 481 R2</cell>
+      <cell ref="J13" column="J" type="s">نور  - د. محمد القايدي 481 R2</cell>
+    </row>
+    <row number="14">
+      <cell ref="A14" column="A">1.4236111111111109</cell>
+      <cell ref="B14" column="B">1.2986111111111107</cell>
+      <cell ref="C14" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D14" column="D" type="s">خلف الجدران  - العقيد خضر ال خطاب 450 R1</cell>
+      <cell ref="E14" column="E" type="s">خلف الجدران  - العقيد خضر ال خطاب 450 R1</cell>
+      <cell ref="F14" column="F" type="s">خلف الجدران  - العقيد خضر ال خطاب 450 R1</cell>
+      <cell ref="G14" column="G" type="s">خلف الجدران  - العقيد خضر ال خطاب 450 R1</cell>
+      <cell ref="H14" column="H" type="s">خلف الجدران  - العقيد خضر ال خطاب 450 R1</cell>
+      <cell ref="I14" column="I" type="s">خلف الجدران  - العقيد خضر ال خطاب 450 R1</cell>
+      <cell ref="J14" column="J" type="s">خلف الجدران  - العقيد خضر ال خطاب 450 R1</cell>
+    </row>
+    <row number="15">
+      <cell ref="A15" column="A">1.4340277777777777</cell>
+      <cell ref="B15" column="B">1.3090277777777775</cell>
+      <cell ref="C15" column="C">1.3888888888888888E-2</cell>
+      <cell ref="D15" column="D" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R2</cell>
+      <cell ref="E15" column="E" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R2</cell>
+      <cell ref="F15" column="F" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R2</cell>
+      <cell ref="G15" column="G" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R2</cell>
+      <cell ref="H15" column="H" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R2</cell>
+      <cell ref="I15" column="I" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R2</cell>
+      <cell ref="J15" column="J" type="s">ارق التفاسير - الشيخ عبد الله بن جراد 277  R2</cell>
+    </row>
+    <row number="16">
+      <cell ref="A16" column="A">1.4479166666666665</cell>
+      <cell ref="B16" column="B">1.3229166666666663</cell>
+      <cell ref="C16" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D16" column="D" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R2</cell>
+      <cell ref="E16" column="E" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R2</cell>
+      <cell ref="F16" column="F" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R2</cell>
+      <cell ref="G16" column="G" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R2</cell>
+      <cell ref="H16" column="H" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R2</cell>
+      <cell ref="I16" column="I" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R2</cell>
+      <cell ref="J16" column="J" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R2</cell>
+    </row>
+    <row number="17">
+      <cell ref="A17" column="A">1.4583333333333333</cell>
+      <cell ref="B17" column="B">1.333333333333333</cell>
+      <cell ref="C17" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D17" column="D" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R2</cell>
+      <cell ref="E17" column="E" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R2</cell>
+      <cell ref="F17" column="F" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R2</cell>
+      <cell ref="G17" column="G" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R2</cell>
+      <cell ref="H17" column="H" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R2</cell>
+      <cell ref="I17" column="I" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R2</cell>
+      <cell ref="J17" column="J" type="s">مسلسل مكتوب والاصدقاء الموسم الاول  127  R2</cell>
+    </row>
+    <row number="18">
+      <cell ref="A18" column="A">1.4652777777777777</cell>
+      <cell ref="B18" column="B">1.3402777777777775</cell>
+      <cell ref="C18" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D18" column="D" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R2</cell>
+      <cell ref="E18" column="E" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R2</cell>
+      <cell ref="F18" column="F" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R2</cell>
+      <cell ref="G18" column="G" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R2</cell>
+      <cell ref="H18" column="H" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R2</cell>
+      <cell ref="I18" column="I" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R2</cell>
+      <cell ref="J18" column="J" type="s">اجمل نظرة - الشيخ مشاري الخراز  - 425  R2</cell>
+    </row>
+    <row number="19">
+      <cell ref="A19" column="A">1.4756944444444444</cell>
+      <cell ref="B19" column="B">1.3506944444444442</cell>
+      <cell ref="C19" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D19" column="D" type="s">حكاية  - فيصل الكاف 282  R2</cell>
+      <cell ref="E19" column="E" type="s">حكاية  - فيصل الكاف 282  R2</cell>
+      <cell ref="F19" column="F" type="s">حكاية  - فيصل الكاف 282  R2</cell>
+      <cell ref="G19" column="G" type="s">حكاية  - فيصل الكاف 282  R2</cell>
+      <cell ref="H19" column="H" type="s">حكاية  - فيصل الكاف 282  R2</cell>
+      <cell ref="I19" column="I" type="s">حكاية  - فيصل الكاف 282  R2</cell>
+      <cell ref="J19" column="J" type="s">حكاية  - فيصل الكاف 282  R2</cell>
+    </row>
+    <row number="20">
+      <cell ref="A20" column="A">1.4826388888888888</cell>
+      <cell ref="B20" column="B">1.3576388888888886</cell>
+      <cell ref="C20" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D20" column="D" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R2</cell>
+      <cell ref="E20" column="E" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R2</cell>
+      <cell ref="F20" column="F" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R2</cell>
+      <cell ref="G20" column="G" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R2</cell>
+      <cell ref="H20" column="H" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R2</cell>
+      <cell ref="I20" column="I" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R2</cell>
+      <cell ref="J20" column="J" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794 R2</cell>
+    </row>
+    <row number="21">
+      <cell ref="A21" column="A">1.4930555555555556</cell>
+      <cell ref="B21" column="B">1.3680555555555554</cell>
+      <cell ref="C21" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D21" column="D" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R3</cell>
+      <cell ref="E21" column="E" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R3</cell>
+      <cell ref="F21" column="F" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R3</cell>
+      <cell ref="G21" column="G" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R3</cell>
+      <cell ref="H21" column="H" type="s">   أذان  صلاة الجمعة من مكة المكرمة +سورة الكهف</cell>
+      <cell ref="I21" column="I" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R3</cell>
+      <cell ref="J21" column="J" type="s">الافق الاعلى  - الشيخ د. صالح المغامسي 963 R3</cell>
+    </row>
+    <row number="22">
+      <cell ref="A22" column="A">1.5</cell>
+      <cell ref="B22" column="B">1.3749999999999998</cell>
+      <cell ref="C22" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D22" column="D" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R3</cell>
+      <cell ref="E22" column="E" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R3</cell>
+      <cell ref="F22" column="F" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R3</cell>
+      <cell ref="G22" column="G" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R3</cell>
+      <cell ref="H22" column="H" type="s">   أذان  صلاة الجمعة من مكة المكرمة +سورة الكهف</cell>
+      <cell ref="I22" column="I" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R3</cell>
+      <cell ref="J22" column="J" type="s">مع المصطفى - الشيخ د. سعد الشثري 152  R3</cell>
+    </row>
+    <row number="23">
+      <cell ref="A23" column="A">1.5069444444444444</cell>
+      <cell ref="B23" column="B">1.3819444444444442</cell>
+      <cell ref="C23" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D23" column="D" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R3</cell>
+      <cell ref="E23" column="E" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R3</cell>
+      <cell ref="F23" column="F" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R3</cell>
+      <cell ref="G23" column="G" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R3</cell>
+      <cell ref="H23" column="H" type="s">   أذان  صلاة الجمعة من مكة المكرمة +سورة الكهف</cell>
+      <cell ref="I23" column="I" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R3</cell>
+      <cell ref="J23" column="J" type="s">قصة قصيدة  - الشيخ د. عائض القرني 693  R3</cell>
+    </row>
+    <row number="24">
+      <cell ref="A24" column="A">1.5138888888888888</cell>
+      <cell ref="B24" column="B">1.3888888888888886</cell>
+      <cell ref="C24" column="C">6.9444444444444441E-3</cell>
+      <cell ref="D24" column="D" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R3</cell>
+      <cell ref="E24" column="E" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R3</cell>
+      <cell ref="F24" column="F" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R3</cell>
+      <cell ref="G24" column="G" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R3</cell>
+      <cell ref="H24" column="H" type="s">   أذان  صلاة الجمعة من مكة المكرمة +سورة الكهف</cell>
+      <cell ref="I24" column="I" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R3</cell>
+      <cell ref="J24" column="J" type="s">رسائل اسرية - الشيخ د. عبد الله المطلق 212  R3</cell>
+    </row>
+    <row number="25">
+      <cell ref="A25" column="A">1.5208333333333333</cell>
+      <cell ref="B25" column="B">1.395833333333333</cell>
+      <cell ref="C25" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D25" column="D" type="s">مشكلات من الحياة - الشيخ د. عبد الله المصلح  - 876- R3 </cell>
+      <cell ref="E25" column="E" type="s">العلم والايمان  جزء 2- د. مصطفى محمود  837 R3</cell>
+      <cell ref="F25" column="F" type="s">مشكلات من الحياة - الشيخ د. عبد الله المصلح  - 876- R3 </cell>
+      <cell ref="G25" column="G" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - R3</cell>
+      <cell ref="H25" column="H" type="s">   أذان  صلاة الجمعة من مكة المكرمة +سورة الكهف</cell>
+      <cell ref="I25" column="I" type="s"> الاتقان لتلاوة القرآن - د. أيمن سويد 930 - R3</cell>
+      <cell ref="J25" column="J" type="s">السوق  - الشيخ صالح كامل 120 ثم 123 R3</cell>
+    </row>
+    <row number="26">
+      <cell ref="A26" column="A" formula="SUM(A25+C25)">1.5625</cell>
+      <cell ref="B26" column="B" formula="SUM(B25+C25)">1.4374999999999998</cell>
+      <cell ref="C26" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D26" column="D" type="s">احسن القصص - د. سعيد القاضي  43 R2</cell>
+      <cell ref="E26" column="E" type="s">احسن القصص - د. سعيد القاضي  43 R2</cell>
+      <cell ref="F26" column="F" type="s">احسن القصص - د. سعيد القاضي  43 R2</cell>
+      <cell ref="G26" column="G" type="s">احسن القصص - د. سعيد القاضي  43 R2</cell>
+      <cell ref="H26" column="H" type="s">احسن القصص - د. سعيد القاضي  43 R2</cell>
+      <cell ref="I26" column="I" type="s">احسن القصص - د. سعيد القاضي  43 R2</cell>
+      <cell ref="J26" column="J" type="s">احسن القصص - د. سعيد القاضي  43 R2</cell>
+    </row>
+    <row number="27">
+      <cell ref="A27" column="A">1.5729166666666667</cell>
+      <cell ref="B27" column="B">1.4479166666666665</cell>
+      <cell ref="C27" column="C">1.7361111111111112E-2</cell>
+      <cell ref="D27" column="D" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R3</cell>
+      <cell ref="E27" column="E" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R3</cell>
+      <cell ref="F27" column="F" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R3</cell>
+      <cell ref="G27" column="G" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R3</cell>
+      <cell ref="H27" column="H" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R3</cell>
+      <cell ref="I27" column="I" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R3</cell>
+      <cell ref="J27" column="J" type="s">السراج المنير  - الشيخ د. علي جمعة  852 R3</cell>
+    </row>
+    <row number="28">
+      <cell ref="A28" column="A">1.5902777777777779</cell>
+      <cell ref="B28" column="B">1.4652777777777777</cell>
+      <cell ref="C28" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D28" column="D" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794  R3</cell>
+      <cell ref="E28" column="E" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794  R3</cell>
+      <cell ref="F28" column="F" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794  R3</cell>
+      <cell ref="G28" column="G" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794  R3</cell>
+      <cell ref="H28" column="H" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794  R3</cell>
+      <cell ref="I28" column="I" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794  R3</cell>
+      <cell ref="J28" column="J" type="s">اشراقات في آيات -  الشيخ د. احمد المعصراوي 794  R3</cell>
+    </row>
+    <row number="29">
+      <cell ref="A29" column="A">1.6006944444444446</cell>
+      <cell ref="B29" column="B">1.4756944444444444</cell>
+      <cell ref="C29" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D29" column="D" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R3</cell>
+      <cell ref="E29" column="E" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R3</cell>
+      <cell ref="F29" column="F" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R3</cell>
+      <cell ref="G29" column="G" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R3</cell>
+      <cell ref="H29" column="H" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R3</cell>
+      <cell ref="I29" column="I" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R3</cell>
+      <cell ref="J29" column="J" type="s">الانوار المحمدية  - د. محمد نوح القضاة  565  R3</cell>
+    </row>
+    <row number="30">
+      <cell ref="A30" column="A">1.6111111111111114</cell>
+      <cell ref="B30" column="B">1.4861111111111112</cell>
+      <cell ref="C30" column="C">5.5555555555555552E-2</cell>
+      <cell ref="D30" column="D" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377 R2</cell>
+      <cell ref="E30" column="E" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377 R2</cell>
+      <cell ref="F30" column="F" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377 R2</cell>
+      <cell ref="G30" column="G" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377 R2</cell>
+      <cell ref="H30" column="H" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377 R2</cell>
+      <cell ref="I30" column="I" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377 R2</cell>
+      <cell ref="J30" column="J" type="s">عمار الارض   - مصطفى حسني - 376 ثم 377 R2</cell>
+    </row>
+    <row number="31" />
+    <row number="32">
+      <cell ref="G32" column="G" type="s"> </cell>
+    </row>
+    <row number="33" />
+  </sheet>
+</workbook>

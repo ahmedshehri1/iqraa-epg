@@ -1,0 +1,387 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook source_file="الخريطة البرامجية لقناة اقرأ الحج من 09 الى 12 ذو الحجة 1447هـالموافق للفترة من 26  - 29 مايو 2026م  EX 2.xlsx">
+  <metadata>
+    <converted_at>2026-05-13T13:16:55</converted_at>
+    <sheet_count>2</sheet_count>
+  </metadata>
+  <sheet index="1" name="خريطة شهر مايو3 2026 الحج (1)">
+    <row number="1">
+      <cell ref="G1" column="G" />
+    </row>
+    <row number="2">
+      <cell ref="D2" column="D" type="s">الخريطة البرامجية لقناة اقرأ الفضائية للفترة من 26  - 29 مايو 2026 .. 1 / 2          </cell>
+      <cell ref="E2" column="E" />
+      <cell ref="F2" column="F" />
+      <cell ref="G2" column="G" />
+    </row>
+    <row number="3">
+      <cell ref="D3" column="D" type="s">من 9 حتى 12 ذو الحجة 1447ه  </cell>
+      <cell ref="E3" column="E" />
+      <cell ref="F3" column="F" />
+      <cell ref="G3" column="G" />
+    </row>
+    <row number="4" />
+    <row number="5">
+      <cell ref="A5" column="A" type="s">مكه</cell>
+      <cell ref="B5" column="B" type="s">GMT</cell>
+      <cell ref="C5" column="C" type="s">المده </cell>
+      <cell ref="D5" column="D" type="s">الثلاثاء 26 مايو 2026</cell>
+      <cell ref="E5" column="E" type="s">الاربعاء 27 مايو 2026</cell>
+      <cell ref="F5" column="F" type="s">الخميس 28 مايو 2026</cell>
+      <cell ref="G5" column="G" type="s">الجمعة 29 مايو 2026</cell>
+    </row>
+    <row number="6">
+      <cell ref="A6" column="A">0.16666666666666666</cell>
+      <cell ref="B6" column="B">4.1666666666666664E-2</cell>
+      <cell ref="C6" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D6" column="D" type="s"> أذان وصلاة الفجر من المدينة المنورة (04:05   04:04) </cell>
+      <cell ref="E6" column="E" type="s">نقل صلاة الفجر  مكة المكرمة  مباشر </cell>
+      <cell ref="F6" column="F" type="s"> أذان وصلاة الفجر من المدينة المنورة (04:05  - 04:04) </cell>
+      <cell ref="G6" column="G" type="s"> أذان وصلاة الفجر من المدينة المنورة (04:05  - 04:04) </cell>
+    </row>
+    <row number="7">
+      <cell ref="A7" column="A" formula="SUM(A6+C6)">0.1875</cell>
+      <cell ref="B7" column="B" formula="SUM(B6+C6)">6.25E-2</cell>
+      <cell ref="C7" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D7" column="D" type="s">قضايا الحج  -د. الهام شاهين  590- R2</cell>
+      <cell ref="E7" column="E" type="s">نقل صلاة الفجر  مكة المكرمة  مباشر </cell>
+      <cell ref="F7" column="F" type="s">قضايا الحج  -د. الهام شاهين  590- R2</cell>
+      <cell ref="G7" column="G" type="s">قضايا الحج  -د. الهام شاهين  590- R2</cell>
+    </row>
+    <row number="8">
+      <cell ref="A8" column="A">0.20833333333333334</cell>
+      <cell ref="B8" column="B">8.3333333333333329E-2</cell>
+      <cell ref="C8" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D8" column="D" type="s">محطات - د.عبد الله السحيباني - 360- R1</cell>
+      <cell ref="E8" column="E" type="s">نقل صلاة الفجر  مكة المكرمة  مباشر </cell>
+      <cell ref="F8" column="F" type="s">محطات - د.عبد الله السحيباني - 360 - R1</cell>
+      <cell ref="G8" column="G" type="s">محطات - د.عبد الله السحيباني - 360 - R1</cell>
+    </row>
+    <row number="9">
+      <cell ref="A9" column="A">0.21875</cell>
+      <cell ref="B9" column="B">9.375E-2</cell>
+      <cell ref="C9" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D9" column="D" type="s">عبادات - د.سليمان الغصن 605 R1</cell>
+      <cell ref="E9" column="E" type="s">نقل صلاة الفجر  مكة المكرمة  مباشر </cell>
+      <cell ref="F9" column="F" type="s">عبادات - د.سليمان الغصن 605 R1</cell>
+      <cell ref="G9" column="G" type="s">عبادات - د.سليمان الغصن 605 R1</cell>
+    </row>
+    <row number="10">
+      <cell ref="A10" column="A">0.22916666666666666</cell>
+      <cell ref="B10" column="B">0.10416666666666667</cell>
+      <cell ref="C10" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D10" column="D" type="s">أحكام الحج  - راضي سعيد  - 561 - R1</cell>
+      <cell ref="E10" column="E" type="s">  نقل 
+صلاة وخطبة  العيد 
+من مكة المكرمة -   مباشر</cell>
+      <cell ref="F10" column="F" type="s">أحكام الحج  - راضي سعيد  - 561 - R1</cell>
+      <cell ref="G10" column="G" type="s">أحكام الحج  - راضي سعيد  - 561 - R1</cell>
+    </row>
+    <row number="11">
+      <cell ref="A11" column="A">0.25</cell>
+      <cell ref="B11" column="B">0.125</cell>
+      <cell ref="C11" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D11" column="D" type="s">الحج في ذاكرتهم - وائل رفيق 801 - R1</cell>
+      <cell ref="E11" column="E" type="s">  نقل 
+صلاة وخطبة  العيد 
+من مكة المكرمة -   مباشر</cell>
+      <cell ref="F11" column="F" type="s">الحج في ذاكرتهم - وائل رفيق  801- R1</cell>
+      <cell ref="G11" column="G" type="s">الحج في ذاكرتهم - وائل رفيق  801- R1</cell>
+    </row>
+    <row number="12">
+      <cell ref="A12" column="A">0.27083333333333331</cell>
+      <cell ref="B12" column="B">0.14583333333333334</cell>
+      <cell ref="C12" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D12" column="D" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582 - R2</cell>
+      <cell ref="E12" column="E" type="s">  نقل 
+صلاة وخطبة  العيد 
+من مكة المكرمة -   مباشر</cell>
+      <cell ref="F12" column="F" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582 - R2</cell>
+      <cell ref="G12" column="G" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582 - R2</cell>
+    </row>
+    <row number="13">
+      <cell ref="A13" column="A">0.28125</cell>
+      <cell ref="B13" column="B">0.15625</cell>
+      <cell ref="C13" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D13" column="D" type="s">مناسك - د. سعد الشثري  803 - R2</cell>
+      <cell ref="E13" column="E" type="s">  نقل 
+صلاة وخطبة  العيد 
+من مكة المكرمة -   مباشر</cell>
+      <cell ref="F13" column="F" type="s">مناسك - د. سعد الشثري  803 - R2</cell>
+      <cell ref="G13" column="G" type="s">مناسك - د. سعد الشثري  803 - R2</cell>
+    </row>
+    <row number="14">
+      <cell ref="A14" column="A">0.29166666666666669</cell>
+      <cell ref="B14" column="B">0.16666666666666666</cell>
+      <cell ref="C14" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D14" column="D" type="s">ملحمة الحج 246- R2</cell>
+      <cell ref="E14" column="E" type="s">  نقل 
+صلاة وخطبة  العيد 
+من مكة المكرمة -   مباشر</cell>
+      <cell ref="F14" column="F" type="s">ملحمة الحج 246-  - R2</cell>
+      <cell ref="G14" column="G" type="s">ملحمة الحج 246-  - R2</cell>
+    </row>
+    <row number="15">
+      <cell ref="A15" column="A">0.30208333333333337</cell>
+      <cell ref="B15" column="B">0.17708333333333331</cell>
+      <cell ref="C15" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D15" column="D" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R2</cell>
+      <cell ref="E15" column="E" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R2</cell>
+      <cell ref="F15" column="F" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R2</cell>
+      <cell ref="G15" column="G" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R2</cell>
+    </row>
+    <row number="16">
+      <cell ref="A16" column="A">0.32291666666666669</cell>
+      <cell ref="B16" column="B">0.19791666666666666</cell>
+      <cell ref="C16" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D16" column="D" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد</cell>
+      <cell ref="E16" column="E" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد</cell>
+      <cell ref="F16" column="F" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد</cell>
+      <cell ref="G16" column="G" type="s">كيف نقرأ القرآن -  الشيخ الدكتور  أيمن سويد</cell>
+    </row>
+    <row number="17">
+      <cell ref="A17" column="A">0.36458333333333337</cell>
+      <cell ref="B17" column="B">0.23958333333333331</cell>
+      <cell ref="C17" column="C">0.13541666666666666</cell>
+      <cell ref="D17" column="D" type="s">  المشاعر  ( مناسك الحج )   - مباشر</cell>
+      <cell ref="E17" column="E" type="s">  المشاعر  ( مناسك الحج )   - مباشر</cell>
+      <cell ref="F17" column="F" type="s">  المشاعر  ( مناسك الحج )   - مباشر</cell>
+      <cell ref="G17" column="G" type="s">  المشاعر  ( مناسك الحج )   - مباشر</cell>
+      <cell ref="I17" column="I" />
+      <cell ref="J17" column="J" />
+      <cell ref="K17" column="K" />
+      <cell ref="L17" column="L" />
+      <cell ref="M17" column="M" />
+    </row>
+    <row number="18">
+      <cell ref="A18" column="A">0.5</cell>
+      <cell ref="B18" column="B">0.375</cell>
+      <cell ref="C18" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D18" column="D" type="s">نقل خطبة عرفة وصلاة الظهر والعصر    مباشر </cell>
+      <cell ref="E18" column="E" type="s">ايام معلومات  - د. أحمد حمودة 977 R2</cell>
+      <cell ref="F18" column="F" type="s">ايام معلومات  - د. أحمد حمودة 977 R2</cell>
+      <cell ref="G18" column="G" type="s">أذان  صلاة الجمعة من مكة المكرمة - مباشر  + سورة الكهف </cell>
+    </row>
+    <row number="19">
+      <cell ref="A19" column="A">0.54166666666666663</cell>
+      <cell ref="B19" column="B">0.41666666666666669</cell>
+      <cell ref="C19" column="C">0.125</cell>
+      <cell ref="D19" column="D" type="s">  المشاعر  ( مناسك الحج ) -    مباشر </cell>
+      <cell ref="E19" column="E" type="s">  المشاعر  ( مناسك الحج ) -    مباشر </cell>
+      <cell ref="F19" column="F" type="s">  المشاعر  ( مناسك الحج ) -    مباشر </cell>
+      <cell ref="G19" column="G" type="s">  المشاعر  ( مناسك الحج ) -    مباشر </cell>
+    </row>
+    <row number="20" />
+  </sheet>
+  <sheet index="2" name="خريطة شهر مايو3 2026 الحج (2)">
+    <row number="1">
+      <cell ref="G1" column="G" />
+    </row>
+    <row number="2">
+      <cell ref="D2" column="D" type="s">الخريطة البرامجية لقناة اقرأ الفضائية للفترة من 26  - 30 مايو 2026م .. 2 / 2          </cell>
+      <cell ref="E2" column="E" />
+      <cell ref="F2" column="F" />
+      <cell ref="G2" column="G" />
+    </row>
+    <row number="3">
+      <cell ref="D3" column="D" type="s">من 9 حتى 13 ذو الحجة 1447ه </cell>
+      <cell ref="E3" column="E" />
+      <cell ref="F3" column="F" />
+      <cell ref="G3" column="G" />
+    </row>
+    <row number="4" />
+    <row number="5">
+      <cell ref="A5" column="A" type="s">مكه</cell>
+      <cell ref="B5" column="B" type="s">GMT</cell>
+      <cell ref="C5" column="C" type="s">المده </cell>
+      <cell ref="D5" column="D" type="s">الثلاثاء 26 مايو 2026</cell>
+      <cell ref="E5" column="E" type="s">الاربعاء 27 مايو 2026</cell>
+      <cell ref="F5" column="F" type="s">الخميس 28 مايو 2026</cell>
+      <cell ref="G5" column="G" type="s">الجمعة 29 مايو 2026</cell>
+    </row>
+    <row number="6">
+      <cell ref="A6" column="A">0.66666666666666663</cell>
+      <cell ref="B6" column="B">0.54166666666666663</cell>
+      <cell ref="C6" column="C">8.3333333333333329E-2</cell>
+      <cell ref="D6" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر  </cell>
+      <cell ref="E6" column="E" type="s">  المشاعر  ( مناسك الحج ) - مباشر  </cell>
+      <cell ref="F6" column="F" type="s">  المشاعر  ( مناسك الحج ) - مباشر  </cell>
+      <cell ref="G6" column="G" type="s">  المشاعر  ( مناسك الحج ) - مباشر  </cell>
+    </row>
+    <row number="7">
+      <cell ref="A7" column="A" formula="SUM(A6+C6)">0.75</cell>
+      <cell ref="B7" column="B" formula="SUM(B6+C6)">0.625</cell>
+      <cell ref="C7" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D7" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+      <cell ref="E7" column="E" type="s">محطات - د.عبد الله السحيباني - 360</cell>
+      <cell ref="F7" column="F" type="s">محطات - د.عبد الله السحيباني - 360</cell>
+      <cell ref="G7" column="G" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+    </row>
+    <row number="8">
+      <cell ref="A8" column="A">0.76041666666666663</cell>
+      <cell ref="B8" column="B">0.63541666666666663</cell>
+      <cell ref="C8" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D8" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+      <cell ref="E8" column="E" type="s">عبادات - د.سليمان الغصن 605</cell>
+      <cell ref="F8" column="F" type="s">عبادات - د.سليمان الغصن 605</cell>
+      <cell ref="G8" column="G" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+    </row>
+    <row number="9">
+      <cell ref="A9" column="A">0.77083333333333326</cell>
+      <cell ref="B9" column="B">0.64583333333333326</cell>
+      <cell ref="C9" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D9" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+      <cell ref="E9" column="E" type="s">قضايا الحج د. الهام شاهين  - 590</cell>
+      <cell ref="F9" column="F" type="s">قضايا الحج د. الهام شاهين  - 590</cell>
+      <cell ref="G9" column="G" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+    </row>
+    <row number="10">
+      <cell ref="A10" column="A">0.79166666666666663</cell>
+      <cell ref="B10" column="B">0.66666666666666663</cell>
+      <cell ref="C10" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D10" column="D" type="s">نقل  أذان وصلاة المغرب من مكة المكرمة ( 18:57 - 18:58 )  - مباشر </cell>
+      <cell ref="E10" column="E" type="s">نقل  أذان وصلاة المغرب من مكة المكرمة ( 18:57 - 18:58 )  - مباشر </cell>
+      <cell ref="F10" column="F" type="s">نقل  أذان وصلاة المغرب من مكة المكرمة ( 18:57 - 18:58 )  - مباشر </cell>
+      <cell ref="G10" column="G" type="s">نقل  أذان وصلاة المغرب من مكة المكرمة ( 18:57 - 18:58 )  - مباشر </cell>
+    </row>
+    <row number="11">
+      <cell ref="A11" column="A">0.8125</cell>
+      <cell ref="B11" column="B">0.6875</cell>
+      <cell ref="C11" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D11" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر   </cell>
+      <cell ref="E11" column="E" type="s">مناسك - د. سعد الشثري803</cell>
+      <cell ref="F11" column="F" type="s">مناسك - د. سعد الشثري803</cell>
+      <cell ref="G11" column="G" type="s">   مكة المكرمة  - مباشر</cell>
+    </row>
+    <row number="12">
+      <cell ref="A12" column="A">0.82291666666666663</cell>
+      <cell ref="B12" column="B">0.69791666666666663</cell>
+      <cell ref="C12" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D12" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر   </cell>
+      <cell ref="E12" column="E" type="s">أحكام الحج  - راضي سعيد  - 561</cell>
+      <cell ref="F12" column="F" type="s">أحكام الحج  - راضي سعيد  - 561</cell>
+      <cell ref="G12" column="G" type="s">   مكة المكرمة  - مباشر</cell>
+    </row>
+    <row number="13">
+      <cell ref="A13" column="A">0.84375</cell>
+      <cell ref="B13" column="B">0.71875</cell>
+      <cell ref="C13" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D13" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر   </cell>
+      <cell ref="E13" column="E" type="s">مكة المكرمة  - مباشر</cell>
+      <cell ref="F13" column="F" type="s">مكة المكرمة  - مباشر</cell>
+      <cell ref="G13" column="G" type="s">   مكة المكرمة  - مباشر</cell>
+    </row>
+    <row number="14">
+      <cell ref="A14" column="A">0.85416666666666663</cell>
+      <cell ref="B14" column="B">0.72916666666666663</cell>
+      <cell ref="C14" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D14" column="D" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة ( 20:27 - 20:28 ) - مباشر  </cell>
+      <cell ref="E14" column="E" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة ( 20:27 - 20:28 ) - مباشر  </cell>
+      <cell ref="F14" column="F" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة ( 20:27 - 20:28 ) - مباشر  </cell>
+      <cell ref="G14" column="G" type="s">نقل  أذان وصلاة العشاء من مكة المكرمة ( 20:27 - 20:28 ) - مباشر  </cell>
+    </row>
+    <row number="15">
+      <cell ref="A15" column="A" formula="SUM(A14+C14)">0.875</cell>
+      <cell ref="B15" column="B" formula="SUM(B14+C14)">0.75</cell>
+      <cell ref="C15" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D15" column="D" type="s">مكة ملتقى الامم د. نبيل حماد 148</cell>
+      <cell ref="E15" column="E" type="s">مكة ملتقى الامم د. نبيل حماد 148</cell>
+      <cell ref="F15" column="F" type="s">مكة ملتقى الامم د. نبيل حماد 148</cell>
+      <cell ref="G15" column="G" type="s">مكة ملتقى الامم د. نبيل حماد 148</cell>
+    </row>
+    <row number="16">
+      <cell ref="A16" column="A">0.89583333333333337</cell>
+      <cell ref="B16" column="B">0.77083333333333337</cell>
+      <cell ref="C16" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D16" column="D" type="s">ملحمة الحج 246</cell>
+      <cell ref="E16" column="E" type="s">ملحمة الحج 246</cell>
+      <cell ref="F16" column="F" type="s">ملحمة الحج 246</cell>
+      <cell ref="G16" column="G" type="s">ملحمة الحج 246</cell>
+    </row>
+    <row number="17">
+      <cell ref="A17" column="A">0.91666666666666674</cell>
+      <cell ref="B17" column="B">0.79166666666666674</cell>
+      <cell ref="C17" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D17" column="D" type="s">الحج في ذاكرتهم - وائل رفيق801</cell>
+      <cell ref="E17" column="E" type="s">الحج في ذاكرتهم - وائل رفيق801</cell>
+      <cell ref="F17" column="F" type="s">الحج في ذاكرتهم - وائل رفيق801</cell>
+      <cell ref="G17" column="G" type="s">الحج في ذاكرتهم - وائل رفيق801</cell>
+    </row>
+    <row number="18">
+      <cell ref="A18" column="A">0.93750000000000011</cell>
+      <cell ref="B18" column="B">0.81250000000000011</cell>
+      <cell ref="C18" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D18" column="D" type="s">ايام معلومات  - د. أحمد حمودة 977</cell>
+      <cell ref="E18" column="E" type="s">ايام معلومات  - د. أحمد حمودة 977</cell>
+      <cell ref="F18" column="F" type="s">ايام معلومات  - د. أحمد حمودة 977</cell>
+      <cell ref="G18" column="G" type="s">ايام معلومات  - د. أحمد حمودة 977</cell>
+    </row>
+    <row number="19">
+      <cell ref="A19" column="A">0.97916666666666674</cell>
+      <cell ref="B19" column="B">0.85416666666666674</cell>
+      <cell ref="C19" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D19" column="D" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582</cell>
+      <cell ref="E19" column="E" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582</cell>
+      <cell ref="F19" column="F" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582</cell>
+      <cell ref="G19" column="G" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582</cell>
+    </row>
+    <row number="20">
+      <cell ref="A20" column="A">0.98958333333333337</cell>
+      <cell ref="B20" column="B">0.86458333333333337</cell>
+      <cell ref="C20" column="C">6.25E-2</cell>
+      <cell ref="D20" column="D" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+      <cell ref="E20" column="E" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+      <cell ref="F20" column="F" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+      <cell ref="G20" column="G" type="s">  المشاعر  ( مناسك الحج ) - مباشر </cell>
+    </row>
+    <row number="21">
+      <cell ref="A21" column="A">1.0520833333333335</cell>
+      <cell ref="B21" column="B">0.92708333333333337</cell>
+      <cell ref="C21" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D21" column="D" type="s">قضايا الحج  -د. الهام شاهين  590 - R1</cell>
+      <cell ref="E21" column="E" type="s">قضايا الحج  -د. الهام شاهين  590 - R1</cell>
+      <cell ref="F21" column="F" type="s">قضايا الحج  -د. الهام شاهين  590 - R1</cell>
+      <cell ref="G21" column="G" type="s">قضايا الحج  -د. الهام شاهين  590 - R1</cell>
+    </row>
+    <row number="22">
+      <cell ref="A22" column="A">1.0729166666666667</cell>
+      <cell ref="B22" column="B">0.94791666666666674</cell>
+      <cell ref="C22" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D22" column="D" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R1</cell>
+      <cell ref="E22" column="E" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R1</cell>
+      <cell ref="F22" column="F" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R1</cell>
+      <cell ref="G22" column="G" type="s">مكة ملتقى الامم د. نبيل حماد 148 - R1</cell>
+    </row>
+    <row number="23">
+      <cell ref="A23" column="A">1.09375</cell>
+      <cell ref="B23" column="B">0.96875000000000011</cell>
+      <cell ref="C23" column="C">2.0833333333333332E-2</cell>
+      <cell ref="D23" column="D" type="s">ملحمة الحج 246- R1</cell>
+      <cell ref="E23" column="E" type="s">ملحمة الحج 246- R1</cell>
+      <cell ref="F23" column="F" type="s">ملحمة الحج 246- R1</cell>
+      <cell ref="G23" column="G" type="s">ملحمة الحج 246- R1</cell>
+    </row>
+    <row number="24">
+      <cell ref="A24" column="A">1.1145833333333333</cell>
+      <cell ref="B24" column="B">0.98958333333333348</cell>
+      <cell ref="C24" column="C">1.0416666666666666E-2</cell>
+      <cell ref="D24" column="D" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582 - R1</cell>
+      <cell ref="E24" column="E" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582 - R1</cell>
+      <cell ref="F24" column="F" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582 - R1</cell>
+      <cell ref="G24" column="G" type="s">يحكى عن الحج ( احمد عبدالجواد + مصعب عرفات ) 582 - R1</cell>
+    </row>
+    <row number="25">
+      <cell ref="A25" column="A">1.125</cell>
+      <cell ref="B25" column="B">1.0000000000000002</cell>
+      <cell ref="C25" column="C">4.1666666666666664E-2</cell>
+      <cell ref="D25" column="D" type="s">ايام معلومات  - د. أحمد حمودة 977 R1</cell>
+      <cell ref="E25" column="E" type="s">ايام معلومات  - د. أحمد حمودة 977 R1</cell>
+      <cell ref="F25" column="F" type="s">ايام معلومات  - د. أحمد حمودة 977 R1</cell>
+      <cell ref="G25" column="G" type="s">ايام معلومات  - د. أحمد حمودة 977 R1</cell>
+    </row>
+    <row number="26" />
+    <row number="27" />
+    <row number="28" />
+    <row number="29" />
+  </sheet>
+</workbook>
